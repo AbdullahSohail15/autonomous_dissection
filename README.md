@@ -267,3 +267,10 @@ scripts/identify_corners.py (motion, IK-checked; the right arm must be in the be
   inside the last sponge -> instruments masked out from the live arm/wrist poses -> RANSAC top plane + rectangle
   (dissect/foam.py) -> calib/sponge_top.yaml (right base). The controller and both GUI panels use it; the touched corners
   are only the fallback. DETECT SPONGE button / D key re-measures while running; --no-detect skips it at start.
+- Plunge-force test (2026-12-11, scripts/plunge_force.py): the knife goes straight down in ONE constant-speed MovL
+  (SpeedL scaled from an air test; default 2 mm/s, 15 mm, capped at sponge height - 5 mm) while the rig load cells
+  (ESP32, 8 channels, 10 Hz; raw counts, not yet calibrated) and the arm's 30004 stream (125 Hz) are logged.
+  --live shows the chart, --record saves it as MP4. Output real/force_tests/<time>/ (log.csv, plot.png,
+  summary.txt). Five runs: contact exactly at the camera-measured top; loading to 7-11 mm, then a punch-through drop
+  (-50 %) or a plateau. Load-cell sign/size depend on the position (bending bars): calibrate with a known mass.
+  media/plunge_force_live.mp4: live chart of run 5. The Nova's own TCP-force estimate shows no signal.

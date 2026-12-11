@@ -1,0 +1,5 @@
+plunge at [ 461.3 -528.4   78.4] mm, target depth 15.0 mm, 2.0 mm/s, wrist [-37.5 -44.2 -30.8]
+samples in the plunge: 600 (load cells 10 Hz)
+stiffness change (2-segment fit) at 8.8 mm depth: slope 717 -> -1517 counts/mm (x-2.1)
+force drops (puncture-like): 7.4 mm (-1749), 7.4 mm (-3069)
+peak force 11182 counts at 9.6 mm
