@@ -1,0 +1,26 @@
+# Autonomous dissection: task, safety and hardware defaults (2026-12-03 defaults, see README).
+cut:
+  depth_mm: 5.0            # tip depth below the foam top along the cut
+  tilt_deg: 30.0           # blade tilted back from vertical so the edge leads (0 = point straight down)
+  hover_mm: 20.0           # approach / retract height above the top surface
+  entry_mm: 3.0            # slow down this far above the surface before plunging
+  edge_margin_mm: 3.0      # cut points must be at least this far inside the top face
+  v_travel_mm_s: 10.0      # peak speeds (min-jerk segments)
+  v_plunge_mm_s: 2.0
+  v_cut_mm_s: 3.0
+  v_retract_mm_s: 5.0
+  rate_hz: 50.0            # trajectory sample / ServoP command rate
+safety:                    # position control only: no force sensing is used (decision 2026-12-03)
+  max_step_mm: 1.0         # largest position change between two consecutive commands
+  confirm_each_phase: true # real robot: ENTER before every phase
+real:
+  arm: right
+  robot_ip: 192.168.5.2
+  pose_topic: /nova2_right/move_pose_rpy
+instrument_cad:                  # Omar's FK note (flange -> instrument tip, CAD, Nov 2026), Dobot flange frame (Tool 0), mm
+  # tip at zero wrist angles (roll = pitch = yaw = 0): used to sanity-check the pivot result
+  tip_straight_mm: {right: [-607.1, 20.68, 31.85], left: [590.1, -20.68, 31.85]}
+  check_tolerance_mm: 10.0
+  blade_edge_axis: [0, -1, 0]   # tip-frame direction the sharp edge faces (-y4: confirmed on the rig 2026-12-11)
+  wrist_signs: [1, 1, 1]        # encoder roll/pitch/yaw -> PDF t1/t2/t3 (NOT confirmed yet: check with the camera)       # pivot result further than this from the CAD tip -> warning
+  # measured 2026-10-09 (lab branch config/tcp/right_tcp.yaml, RMS 2.2 mm): [-587.8, 18.4, 27.7]

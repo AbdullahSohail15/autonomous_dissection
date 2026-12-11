@@ -1,0 +1,9 @@
+plan: 47.0 s, phases ['approach', 'plunge', 'cut', 'retract'], depth 5.0 mm, tilt 30.0 deg
+sim exit 0 after 2872 s (log: /home/abdullah/medical_robotics/autonomous_dissection/sim/outputs/full_5mm/sim.log)
+phase      track err mean/max [mm]   blade |F| mean/max [N]   cells sum max [N]
+approach     0.00 /   0.00             0.000 /  0.000            0.001
+plunge       0.01 /   0.01             0.530 /  1.327            1.327
+cut          0.01 /   0.07             0.818 /  4.455            1.421
+retract      0.00 /   0.00             0.003 /  0.044            0.044
+cut faces at the end: 0
+tip below the surface along the line: 0.0 .. 43.1 mm of 43.1 mm; min tip z -5.0 mm (planned -5.0)

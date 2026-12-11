@@ -1,0 +1,93 @@
+---------------------------------------
+Checking SOFA_ROOT and SOFAPYTHON3_ROOT
+Using environment variable SOFA_ROOT: /home/abdullah/sofa/SOFA_v26.06.00_Linux
+---------------------------------------
+autopilot: knife follows /home/abdullah/medical_robotics/autonomous_dissection/sim/outputs/test1/autopilot.npz (2352 samples, 47.0 s); wrist q [-26.8  12.4 -74.1] deg
+[DEPRECATED] [RequiredPlugin(Sofa.Component.StateContainer)] The name of the plugin to load (Sofa.Component.StateContainer) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.StateContainer' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.StateContainer.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Topology.Container.Constant)] The name of the plugin to load (Sofa.Component.Topology.Container.Constant) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Topology.Container.Constant' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.Topology.Container.Constant.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Topology.Container.Dynamic)] The name of the plugin to load (Sofa.Component.Topology.Container.Dynamic) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Topology.Container.Dynamic' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.Topology.Container.Dynamic.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Topology.Mapping)] The name of the plugin to load (Sofa.Component.Topology.Mapping) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Topology.Mapping' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.Topology.Mapping.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Topology.Utility)] The name of the plugin to load (Sofa.Component.Topology.Utility) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Topology.Utility' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.Topology.Utility.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Mapping.NonLinear)] The name of the plugin to load (Sofa.Component.Mapping.NonLinear) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Mapping.NonLinear' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.Mapping.NonLinear.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.SolidMechanics.FEM.Elastic)] The name of the plugin to load (Sofa.Component.SolidMechanics.FEM.Elastic) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.SolidMechanics.FEM.Elastic' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.SolidMechanics.FEM.Elastic.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.SolidMechanics.Spring)] The name of the plugin to load (Sofa.Component.SolidMechanics.Spring) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.SolidMechanics.Spring' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.SolidMechanics.Spring.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Mass)] The name of the plugin to load (Sofa.Component.Mass) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Mass' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.Mass.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.ODESolver.Backward)] The name of the plugin to load (Sofa.Component.ODESolver.Backward) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.ODESolver.Backward' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.ODESolver.Backward.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.LinearSolver.Direct)] The name of the plugin to load (Sofa.Component.LinearSolver.Direct) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.LinearSolver.Direct' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.LinearSolver.Direct.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.AnimationLoop)] The name of the plugin to load (Sofa.Component.AnimationLoop) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.AnimationLoop' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.AnimationLoop.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Constraint.Lagrangian.Solver)] The name of the plugin to load (Sofa.Component.Constraint.Lagrangian.Solver) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Constraint.Lagrangian.Solver' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.Constraint.Lagrangian.Solver.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Constraint.Lagrangian.Correction)] The name of the plugin to load (Sofa.Component.Constraint.Lagrangian.Correction) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Constraint.Lagrangian.Correction' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.Constraint.Lagrangian.Correction.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Constraint.Lagrangian.Model)] The name of the plugin to load (Sofa.Component.Constraint.Lagrangian.Model) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Constraint.Lagrangian.Model' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.Constraint.Lagrangian.Model.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Collision.Detection.Algorithm)] The name of the plugin to load (Sofa.Component.Collision.Detection.Algorithm) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Collision.Detection.Algorithm' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.Collision.Detection.Algorithm.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Collision.Detection.Intersection)] The name of the plugin to load (Sofa.Component.Collision.Detection.Intersection) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Collision.Detection.Intersection' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.Collision.Detection.Intersection.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Collision.Geometry)] The name of the plugin to load (Sofa.Component.Collision.Geometry) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Collision.Geometry' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.Collision.Geometry.so
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Collision.Response.Contact)] The name of the plugin to load (Sofa.Component.Collision.Response.Contact) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Collision.Response.Contact' may be loaded, but this may change in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/abdullah/sofa/SOFA_v26.06.00_Linux/lib/libSofa.Component.Collision.Response.Contact.so
+live sim: dt 20 ms, mesh [10, 8, 5] (400 nodes, spacing [ 9.6 10.1  5.2] mm), springs cells, grasp margin 5.1 mm, 160 grasp candidates, zero-width cutting above 0.8 N (radius 5.1 mm); listening on udp://127.0.0.1:47811
+  t=  2.1s  step   8.8 ms  lag  -1133 ms  console NO SIGNAL  grasped 0  cut faces 0  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t=  4.3s  step   8.8 ms  lag  -2305 ms  console NO SIGNAL  grasped 0  cut faces 0  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t=  6.4s  step   9.3 ms  lag  -3361 ms  console NO SIGNAL  grasped 0  cut faces 0  cells +0.076 N  grasper |F| 0.000 N  blade |F| 0.038 N
+  t=  8.4s  step   9.3 ms  lag  -4417 ms  console NO SIGNAL  grasped 0  cut faces 0  cells +2.185 N  grasper |F| 0.000 N  blade |F| 2.147 N
+  t= 10.4s  step   9.5 ms  lag  -5414 ms  console NO SIGNAL  grasped 0  cut faces 0  cells +2.851 N  grasper |F| 0.000 N  blade |F| 2.814 N
+  t= 12.5s  step   9.4 ms  lag  -6451 ms  console NO SIGNAL  grasped 0  cut faces 0  cells +2.853 N  grasper |F| 0.000 N  blade |F| 2.815 N
+  t= 14.6s  step   9.2 ms  lag  -7527 ms  console NO SIGNAL  grasped 0  cut faces 0  cells +2.854 N  grasper |F| 0.000 N  blade |F| 2.855 N
+  t= 16.6s  step   9.2 ms  lag  -8600 ms  console NO SIGNAL  grasped 0  cut faces 0  cells +2.862 N  grasper |F| 0.000 N  blade |F| 3.218 N
+  t= 18.7s  step   9.4 ms  lag  -9633 ms  console NO SIGNAL  grasped 0  cut faces 0  cells +2.360 N  grasper |F| 0.000 N  blade |F| 2.697 N
+[DEPRECATED] [RequiredPlugin(Sofa.Component.StateContainer)] The name of the plugin to load (Sofa.Component.StateContainer) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.StateContainer' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Topology.Container.Constant)] The name of the plugin to load (Sofa.Component.Topology.Container.Constant) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Topology.Container.Constant' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Topology.Container.Dynamic)] The name of the plugin to load (Sofa.Component.Topology.Container.Dynamic) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Topology.Container.Dynamic' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Topology.Mapping)] The name of the plugin to load (Sofa.Component.Topology.Mapping) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Topology.Mapping' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Topology.Utility)] The name of the plugin to load (Sofa.Component.Topology.Utility) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Topology.Utility' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Mapping.NonLinear)] The name of the plugin to load (Sofa.Component.Mapping.NonLinear) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Mapping.NonLinear' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.SolidMechanics.FEM.Elastic)] The name of the plugin to load (Sofa.Component.SolidMechanics.FEM.Elastic) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.SolidMechanics.FEM.Elastic' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.SolidMechanics.Spring)] The name of the plugin to load (Sofa.Component.SolidMechanics.Spring) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.SolidMechanics.Spring' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Mass)] The name of the plugin to load (Sofa.Component.Mass) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Mass' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.ODESolver.Backward)] The name of the plugin to load (Sofa.Component.ODESolver.Backward) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.ODESolver.Backward' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.LinearSolver.Direct)] The name of the plugin to load (Sofa.Component.LinearSolver.Direct) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.LinearSolver.Direct' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.AnimationLoop)] The name of the plugin to load (Sofa.Component.AnimationLoop) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.AnimationLoop' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Constraint.Lagrangian.Solver)] The name of the plugin to load (Sofa.Component.Constraint.Lagrangian.Solver) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Constraint.Lagrangian.Solver' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Constraint.Lagrangian.Correction)] The name of the plugin to load (Sofa.Component.Constraint.Lagrangian.Correction) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Constraint.Lagrangian.Correction' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Constraint.Lagrangian.Model)] The name of the plugin to load (Sofa.Component.Constraint.Lagrangian.Model) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Constraint.Lagrangian.Model' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Collision.Detection.Algorithm)] The name of the plugin to load (Sofa.Component.Collision.Detection.Algorithm) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Collision.Detection.Algorithm' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Collision.Detection.Intersection)] The name of the plugin to load (Sofa.Component.Collision.Detection.Intersection) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Collision.Detection.Intersection' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Collision.Geometry)] The name of the plugin to load (Sofa.Component.Collision.Geometry) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Collision.Geometry' may be loaded, but this may change in the future.
+[DEPRECATED] [RequiredPlugin(Sofa.Component.Collision.Response.Contact)] The name of the plugin to load (Sofa.Component.Collision.Response.Contact) must be defined in the Data 'pluginName', not in the the Data 'name'. The plugin 'Sofa.Component.Collision.Response.Contact' may be loaded, but this may change in the future.
+  t= 20.5s  step  10.1 ms  lag -10448 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 22.3s  step  10.8 ms  lag -11226 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 23.9s  step  11.6 ms  lag -11882 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 25.8s  step  10.4 ms  lag -12736 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 27.7s  step  10.4 ms  lag -13587 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 29.5s  step  10.6 ms  lag -14400 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 31.2s  step  11.2 ms  lag -15099 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 32.9s  step  11.5 ms  lag -15778 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 34.6s  step  11.0 ms  lag -16529 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 36.4s  step  10.7 ms  lag -17329 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 38.2s  step  10.7 ms  lag -18126 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 40.1s  step  10.4 ms  lag -18963 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 42.0s  step   9.8 ms  lag -19922 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 44.0s  step   9.7 ms  lag -20899 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 46.0s  step   9.7 ms  lag -21876 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+  t= 47.9s  step   9.7 ms  lag -22835 ms  console NO SIGNAL  grasped 0  cut faces 4  cells +0.038 N  grasper |F| 0.000 N  blade |F| 0.000 N
+saved /home/abdullah/medical_robotics/autonomous_dissection/sim/outputs/test1/sim.npz: 2401 steps; step median 9.7 ms, p95 11.5 ms, 0% of steps over the 20 ms budget
+[INFO]    [SofaPython3.Simulation] Sofa.Simulation unload()
+[INFO]    [SofaPython3] Clearing Sofa.Core cache...
+[INFO]    [SofaPython3.Core] Sofa.Core unload()
+[INFO]    [SofaPython3.Helper] Sofa.Helper unload()

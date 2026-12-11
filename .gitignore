@@ -1,0 +1,18 @@
+# environments / caches
+.venv*/
+__pycache__/
+*.pyc
+# large data (kept locally)
+models/*.pt
+*.npz
+*.npy
+captures/
+real/runs/**/*.png
+# raw video (the compressed demo in media/ is committed)
+*.avi
+*.mkv
+real/**/*.mp4
+# GUI runtime files
+real/gui_cmd.txt
+real/gui_status.txt*
+real/drag_watchdog.log

@@ -1,0 +1,5 @@
+foam: 46.4 x 30.8 x 28.1 mm, plane rms 0.20 mm, centre (cam) [ 13.5 -13.4 336.2] mm
+cut: start [-15.  -6.] -> end [15.  6.] mm (foam frame), length 32.3 mm
+plan: 40.3 s; phases ['approach', 'plunge', 'cut', 'retract']; depth 5.0 mm, tilt 30.0 deg
+preview: /home/abdullah/medical_robotics/autonomous_dissection/real/runs/20261203_142130/preview.jpg
+calib/robot.yaml has no hand-eye/knife calibration: stopping after the camera-frame plan

@@ -1,0 +1,8 @@
+  prompt: pixel [1071.4  426.9], region 32.7 mm above the fixture plane
+  SAM 2: mask 93020 px (4.5% of the image) in 0.61 s -> /home/abdullah/medical_robotics/autonomous_dissection/scripts/../real/runs/20261210_164642/mask.png
+foam: 47.3 x 33.6 x 28.4 mm, plane rms 0.35 mm, centre (cam) [ 14.1 -14.2 344.6] mm
+corner start (no hand-eye yet: right-most in the image (the right arm's side)): corner 3, diagonal to the opposite corner
+cut: start [-20.2  13.3] -> end [ 20.2 -13.3] mm (foam frame), length 48.3 mm
+plan: 50.3 s; phases ['approach', 'plunge', 'cut', 'retract']; depth 5.0 mm, tilt 30.0 deg
+preview: /home/abdullah/medical_robotics/autonomous_dissection/real/runs/20261210_164642/preview.jpg
+calib/robot.yaml has no hand-eye/knife calibration: stopping after the camera-frame plan

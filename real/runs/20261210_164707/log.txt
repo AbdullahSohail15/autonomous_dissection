@@ -1,0 +1,1 @@
+stereo calibration check: epipolar error 5.94 px on 282 matches (valid ~0.5, limit 1.5)

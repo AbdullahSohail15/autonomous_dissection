@@ -1,0 +1,10 @@
+plan: 47.0 s, phases ['approach', 'plunge', 'cut', 'retract'], depth 5.0 mm, tilt 30.0 deg
+sim exit 0 after 3197 s (log: /home/abdullah/medical_robotics/autonomous_dissection/sim/outputs/full_5mm_geom/sim.log)
+phase      tip tracking error mean/max [mm]
+approach     0.00 /   0.00
+plunge       0.01 /   0.02
+cut          0.02 /   0.06
+retract      0.00 /   0.01
+cut faces at the end: 62
+tip below the surface along the line: 0.0 .. 43.1 mm of 43.1 mm; min tip z -5.0 mm (planned -5.0)
+faces opened while the tip was 0.0 .. 42.4 mm along the line (last at t = 34.2 s)

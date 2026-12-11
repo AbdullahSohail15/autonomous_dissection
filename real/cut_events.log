@@ -1,0 +1,1368 @@
+18:48:32 [idle    ] press C to pick a cut
+18:48:38 [idle    ] CUT button pressed
+18:48:38 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+18:48:44 [pickA   ] right-click at display (1530, 636) in the CAMERA panel
+18:48:44 [pickB   ] RIGHT-CLICK point B
+18:48:45 [pickB   ] right-click at display (1399, 567) in the CAMERA panel
+18:48:45 [checking] checking the plan with the controller...
+18:48:45 [checking] checking the plan with the controller...
+18:48:46 [idle    ] PLAN REFUSED: no approach height from 20 down to 6 mm works: 'approach: 6 mm above A': the controller finds no IK solution (out of reach)
+18:48:47 [idle    ] GO button pressed
+18:48:47 [idle    ] GO ignored: no checked plan (state 'idle'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+18:48:59 [idle    ] GO button pressed
+18:48:59 [idle    ] GO ignored: no checked plan (state 'idle'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+18:48:59 [idle    ] GO button pressed
+18:48:59 [idle    ] GO ignored: no checked plan (state 'idle'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+18:49:18 [idle    ] CUT button pressed
+18:49:18 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+18:49:19 [pickA   ] right-click at display (1550, 589) in the CAMERA panel
+18:49:19 [pickA   ] that point is outside the sponge top (or < 3 mm from its edge): pick again
+18:49:20 [pickA   ] right-click at display (1535, 588) in the CAMERA panel
+18:49:20 [pickB   ] RIGHT-CLICK point B
+18:49:21 [pickB   ] right-click at display (1535, 588) in the CAMERA panel
+18:49:21 [pickB   ] B is too close to A (< 4 mm): pick B again
+18:49:22 [pickB   ] right-click at display (1391, 587) in the CAMERA panel
+18:49:22 [checking] checking the plan with the controller...
+18:49:22 [checking] checking the plan with the controller...
+18:49:23 [idle    ] PLAN REFUSED: no approach height from 20 down to 6 mm works: 'approach: 6 mm above A': the controller finds no IK solution (out of reach)
+18:49:24 [idle    ] GO button pressed
+18:49:24 [idle    ] GO ignored: no checked plan (state 'idle'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+18:51:49 [idle    ] press C to pick a cut
+18:51:49 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+18:51:49 [pickB   ] RIGHT-CLICK point B
+18:51:49 [checking] checking the plan with the controller...
+18:51:49 [checking] checking the plan with the controller...
+18:51:49 [ready   ] PLAN OK: cut 39 mm, 5 mm deep, approach 20 mm, left gripper 107 mm away. Blade edge aligned with A->B?  GO button (or G),  X = cancel
+18:51:49 [idle    ] press C to pick a cut
+18:51:49 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+18:51:49 [pickB   ] RIGHT-CLICK point B
+18:51:49 [checking] checking the plan with the controller...
+18:51:49 [checking] checking the plan with the controller...
+18:51:50 [ready   ] PLAN OK: cut 16 mm, 5 mm deep, approach 20 mm, left gripper 115 mm away. Blade edge aligned with A->B?  GO button (or G),  X = cancel
+18:52:24 [idle    ] CUT button pressed
+18:52:24 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+18:52:26 [pickA   ] right-click at display (1541, 621) in the CAMERA panel
+18:52:26 [pickB   ] RIGHT-CLICK point B
+18:52:27 [pickB   ] right-click at display (1407, 616) in the CAMERA panel
+18:52:27 [checking] checking the plan with the controller...
+18:52:27 [checking] checking the plan with the controller...
+18:52:28 [ready   ] PLAN OK: cut 32 mm, 5 mm deep, approach 20 mm, left gripper 108 mm away. Blade edge aligned with A->B?  GO button (or G),  X = cancel
+18:52:31 [ready   ] GO button pressed
+18:52:31 [ready   ] GO pressed: starting the cut
+18:52:31 [running ] RUNNING 1/5: approach: 20 mm above A   (S = STOP)
+18:52:33 [running ] RUNNING 2/5: down to 2 mm above A   (S = STOP)
+18:52:35 [running ] RUNNING 3/5: PLUNGE 5 mm at A   (S = STOP)
+18:52:37 [running ] RUNNING 4/5: CUT to B   (S = STOP)
+18:52:40 [running ] RUNNING 5/5: lift 20 mm above B   (S = STOP)
+18:52:42 [idle    ] CUT DONE (knife 20 mm above B). C = new cut
+18:53:01 [idle    ] CUT button pressed
+18:53:01 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+18:53:05 [pickA   ] right-click at display (1508, 588) in the CAMERA panel
+18:53:05 [pickB   ] RIGHT-CLICK point B
+18:53:07 [pickB   ] right-click at display (1428, 546) in the CAMERA panel
+18:53:07 [checking] checking the plan with the controller...
+18:53:07 [checking] checking the plan with the controller...
+18:53:08 [ready   ] PLAN OK: cut 22 mm, 5 mm deep, approach 20 mm, left gripper 106 mm away. Blade edge aligned with A->B?  GO button (or G),  X = cancel
+18:53:09 [ready   ] GO button pressed
+18:53:09 [ready   ] GO pressed: starting the cut
+18:53:09 [running ] RUNNING 1/5: approach: 20 mm above A   (S = STOP)
+18:53:10 [running ] RUNNING 2/5: down to 2 mm above A   (S = STOP)
+18:53:12 [running ] RUNNING 3/5: PLUNGE 5 mm at A   (S = STOP)
+18:53:14 [running ] RUNNING 4/5: CUT to B   (S = STOP)
+18:53:16 [running ] RUNNING 5/5: lift 20 mm above B   (S = STOP)
+18:53:18 [idle    ] CUT DONE (knife 20 mm above B). C = new cut
+18:53:47 [idle    ] CUT button pressed
+18:53:47 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+18:53:49 [pickA   ] right-click at display (1365, 650) in the CAMERA panel
+18:53:49 [pickA   ] that point is outside the sponge top (or < 3 mm from its edge): pick again
+18:53:51 [pickA   ] right-click at display (1365, 650) in the CAMERA panel
+18:53:51 [pickA   ] that point is outside the sponge top (or < 3 mm from its edge): pick again
+18:53:52 [pickA   ] right-click at display (1371, 646) in the CAMERA panel
+18:53:52 [pickB   ] RIGHT-CLICK point B
+18:53:54 [pickB   ] right-click at display (1549, 532) in the CAMERA panel
+18:53:54 [pickB   ] that point is outside the sponge top (or < 3 mm from its edge): pick again
+18:53:55 [pickB   ] right-click at display (1549, 532) in the CAMERA panel
+18:53:55 [pickB   ] that point is outside the sponge top (or < 3 mm from its edge): pick again
+18:53:56 [pickB   ] right-click at display (1542, 546) in the CAMERA panel
+18:53:56 [checking] checking the plan with the controller...
+18:53:56 [checking] checking the plan with the controller...
+18:53:56 [ready   ] PLAN OK: cut 47 mm, 5 mm deep, approach 20 mm, left gripper 104 mm away. Blade edge aligned with A->B?  GO button (or G),  X = cancel
+18:53:57 [ready   ] right-click ignored: press CUT first (state 'ready')
+18:54:00 [ready   ] GO button pressed
+18:54:00 [ready   ] GO pressed: starting the cut
+18:54:00 [running ] RUNNING 1/5: approach: 20 mm above A   (S = STOP)
+18:54:02 [running ] RUNNING 2/5: down to 2 mm above A   (S = STOP)
+18:54:04 [running ] RUNNING 3/5: PLUNGE 5 mm at A   (S = STOP)
+18:54:06 [running ] RUNNING 4/5: CUT to B   (S = STOP)
+18:54:10 [running ] RUNNING 5/5: lift 20 mm above B   (S = STOP)
+18:54:12 [idle    ] CUT DONE (knife 20 mm above B). C = new cut
+19:01:27 [idle    ] press C to pick a cut
+19:01:31 [idle    ] wrist at roll +1, pitch -1, yaw -2 deg (any plan must be re-made: C)
+19:01:58 [idle    ] press C to pick a cut
+19:02:15 [idle    ] press C to pick a cut
+19:02:38 [idle    ] CUT button pressed
+19:02:38 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:02:40 [pickA   ] right-click at display (1376, 641) in the CAMERA panel
+19:02:40 [pickB   ] RIGHT-CLICK point B
+19:02:42 [pickB   ] right-click at display (1536, 548) in the CAMERA panel
+19:02:42 [checking] checking the plan with the controller...
+19:02:42 [checking] checking the plan with the controller...
+19:02:43 [ready   ] PLAN OK: cut 44 mm, 5 mm deep, approach 20 mm, left gripper 105 mm away. Blade edge aligned with A->B?  GO button (or G),  X = cancel
+19:02:45 [ready   ] GO pressed
+19:02:45 [ready   ] GO pressed: starting the cut
+19:02:45 [running ] RUNNING 1/6: lift straight up   (S = STOP)
+19:02:47 [running ] RUNNING 2/6: approach: 20 mm above A   (S = STOP)
+19:02:49 [running ] RUNNING 3/6: down to 2 mm above A   (S = STOP)
+19:02:51 [running ] RUNNING 4/6: PLUNGE 5 mm at A   (S = STOP)
+19:02:53 [running ] RUNNING 5/6: CUT to B   (S = STOP)
+19:02:57 [running ] RUNNING 6/6: lift 20 mm above B   (S = STOP)
+19:02:59 [idle    ] CUT DONE (knife 20 mm above B). C = new cut
+19:03:17 [idle    ] wrist at roll +38, pitch -1, yaw -2 deg (any plan must be re-made: C)
+19:03:21 [idle    ] wrist at roll +38, pitch +20, yaw -1 deg (any plan must be re-made: C)
+19:03:30 [idle    ] wrist at roll +38, pitch +20, yaw -27 deg (any plan must be re-made: C)
+19:04:52 [idle    ] WRIST: wrist did not reach (39.2, 20.9, 30.4); now [38.4 20.3 28.7]
+19:06:34 [idle    ] press C to pick a cut
+19:06:39 [idle    ] POINT DOWN: roll +38, pitch -46, yaw +27 -> blade 0.1 deg from vertical, tip moves to +6 mm vs sponge top. MOVE WRIST to do it.
+19:08:04 [idle    ] press C to pick a cut
+19:08:20 [idle    ] CUT button pressed
+19:08:20 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:08:22 [pickA   ] right-click at display (1385, 641) in the CAMERA panel
+19:08:22 [pickB   ] RIGHT-CLICK point B
+19:08:23 [pickB   ] right-click at display (1521, 558) in the CAMERA panel
+19:08:23 [checking] checking the plan with the controller...
+19:08:23 [checking] checking the plan with the controller...
+19:08:24 [ready   ] PLAN OK: cut 38 mm, 5 mm deep, approach 20 mm, left gripper 107 mm away. Blade edge aligned with A->B?  GO button (or G),  X = cancel
+19:08:25 [ready   ] GO pressed
+19:08:25 [ready   ] GO pressed: starting the cut
+19:08:25 [running ] RUNNING 1/5: approach: 20 mm above A   (S = STOP)
+19:08:27 [running ] RUNNING 2/5: down to 2 mm above A   (S = STOP)
+19:08:29 [running ] RUNNING 3/5: PLUNGE 5 mm at A   (S = STOP)
+19:08:30 [running ] RUNNING 4/5: CUT to B   (S = STOP)
+19:08:34 [running ] RUNNING 5/5: lift 20 mm above B   (S = STOP)
+19:08:36 [idle    ] CUT DONE (knife 20 mm above B). C = new cut
+19:15:44 [idle    ] press C to pick a cut
+19:15:45 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:15:45 [pickB   ] RIGHT-CLICK point B
+19:15:45 [checking] checking the plan with the controller...
+19:15:45 [checking] checking the plan with the controller...
+19:15:45 [idle    ] PLAN REFUSED: no approach height from 20 to 6 mm works: while the wrist turns the tip would go +4 mm vs the sponge top: lift the knife first (U) or start higher
+19:16:03 [idle    ] press C to pick a cut
+19:16:04 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:16:04 [pickB   ] RIGHT-CLICK point B
+19:16:04 [checking] checking the plan with the controller...
+19:16:04 [checking] checking the plan with the controller...
+19:16:08 [ready   ] PLAN OK: wrist -> +38/-46/+27 (blade 0.1 deg from vertical), then a CHECK pause; cut 21 mm, 5 mm deep, 15 saw strokes of 3 mm, left gripper 113 mm away.  GO = start,  X = cancel
+19:16:08 [ready   ] GO pressed: starting
+19:16:08 [running ] RUNNING 1/37: lift straight up to 25 mm above the sponge   (STOP = S)
+19:16:08 [running ] RUNNING 2/37: wrist: blade straight down   (STOP = S)
+19:16:09 [running ] RUNNING 3/37: CHECK the real blade   (STOP = S)
+19:16:09 [confirm ] CHECK: is the REAL blade pointing straight down and on the gold line in the camera panel? GO = yes, continue the cut;  X = no, abort (the wrist stays)
+19:16:09 [confirm ] confirmed: continuing the cut
+19:16:09 [running ] RUNNING 4/37: approach: 20 mm above A   (STOP = S)
+19:16:09 [running ] RUNNING 5/37: down to 2 mm above A   (STOP = S)
+19:16:10 [running ] RUNNING 6/37: PLUNGE 5 mm at A   (STOP = S)
+19:16:10 [running ] RUNNING 7/37: saw 1/15: up   (STOP = S)
+19:16:10 [running ] RUNNING 8/37: saw 1/15: down   (STOP = S)
+19:16:10 [running ] RUNNING 9/37: saw 2/15: up   (STOP = S)
+19:16:11 [running ] RUNNING 10/37: saw 2/15: down   (STOP = S)
+19:16:11 [running ] RUNNING 11/37: saw 3/15: up   (STOP = S)
+19:16:11 [running ] RUNNING 12/37: saw 3/15: down   (STOP = S)
+19:16:12 [running ] RUNNING 13/37: saw 4/15: up   (STOP = S)
+19:16:12 [running ] RUNNING 14/37: saw 4/15: down   (STOP = S)
+19:16:12 [running ] RUNNING 15/37: saw 5/15: up   (STOP = S)
+19:16:13 [running ] RUNNING 16/37: saw 5/15: down   (STOP = S)
+19:16:13 [running ] RUNNING 17/37: saw 6/15: up   (STOP = S)
+19:16:13 [running ] RUNNING 18/37: saw 6/15: down   (STOP = S)
+19:16:13 [running ] RUNNING 19/37: saw 7/15: up   (STOP = S)
+19:16:14 [running ] RUNNING 20/37: saw 7/15: down   (STOP = S)
+19:16:14 [running ] RUNNING 21/37: saw 8/15: up   (STOP = S)
+19:16:14 [running ] RUNNING 22/37: saw 8/15: down   (STOP = S)
+19:16:15 [running ] RUNNING 23/37: saw 9/15: up   (STOP = S)
+19:16:15 [running ] RUNNING 24/37: saw 9/15: down   (STOP = S)
+19:16:15 [running ] RUNNING 25/37: saw 10/15: up   (STOP = S)
+19:16:16 [running ] RUNNING 26/37: saw 10/15: down   (STOP = S)
+19:16:16 [running ] RUNNING 27/37: saw 11/15: up   (STOP = S)
+19:16:16 [running ] RUNNING 28/37: saw 11/15: down   (STOP = S)
+19:16:16 [running ] RUNNING 29/37: saw 12/15: up   (STOP = S)
+19:16:17 [running ] RUNNING 30/37: saw 12/15: down   (STOP = S)
+19:16:17 [running ] RUNNING 31/37: saw 13/15: up   (STOP = S)
+19:16:17 [running ] RUNNING 32/37: saw 13/15: down   (STOP = S)
+19:16:18 [running ] RUNNING 33/37: saw 14/15: up   (STOP = S)
+19:16:18 [running ] RUNNING 34/37: saw 14/15: down   (STOP = S)
+19:16:18 [running ] RUNNING 35/37: saw 15/15: up   (STOP = S)
+19:16:19 [running ] RUNNING 36/37: saw 15/15: down   (STOP = S)
+19:16:19 [running ] RUNNING 37/37: lift 20 mm above B   (STOP = S)
+19:16:19 [idle    ] CUT DONE (knife 20 mm above B). C = new cut
+19:16:32 [idle    ] press C to pick a cut
+19:16:56 [idle    ] CUT button pressed
+19:16:56 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:16:56 [pickA   ] CUT button pressed
+19:16:56 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:17:00 [pickA   ] right-click at display (1400, 606) in the CAMERA panel
+19:17:00 [pickB   ] RIGHT-CLICK point B
+19:17:01 [pickB   ] right-click at display (1473, 553) in the CAMERA panel
+19:17:01 [checking] checking the plan with the controller...
+19:17:01 [checking] checking the plan with the controller...
+19:17:03 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:17:05 [ready   ] PLAN OK: wrist -> +38/-46/+27 (blade 0.1 deg from vertical), then a CHECK pause; cut 21 mm, 5 mm deep, 15 saw strokes of 3 mm, left gripper 106 mm away.  GO = start,  X = cancel
+19:17:35 [ready   ] GO pressed: starting
+19:17:35 [running ] RUNNING 1/37: lift straight up to 25 mm above the sponge   (STOP = S)
+19:17:36 [running ] RUNNING 2/37: wrist: blade straight down   (STOP = S)
+19:17:43 [running ] RUNNING 3/37: CHECK the real blade   (STOP = S)
+19:17:43 [confirm ] CHECK: is the REAL blade pointing straight down and on the gold line in the camera panel? GO = yes, continue the cut;  X = no, abort (the wrist stays)
+19:18:06 [confirm ] confirmed: continuing the cut
+19:18:06 [running ] RUNNING 4/37: approach: 20 mm above A   (STOP = S)
+19:18:08 [running ] RUNNING 5/37: down to 2 mm above A   (STOP = S)
+19:18:10 [running ] RUNNING 6/37: PLUNGE 5 mm at A   (STOP = S)
+19:18:12 [running ] RUNNING 7/37: saw 1/15: up   (STOP = S)
+19:18:13 [running ] RUNNING 8/37: saw 1/15: down   (STOP = S)
+19:18:15 [running ] RUNNING 9/37: saw 2/15: up   (STOP = S)
+19:18:16 [running ] RUNNING 10/37: saw 2/15: down   (STOP = S)
+19:18:17 [running ] RUNNING 11/37: saw 3/15: up   (STOP = S)
+19:18:19 [running ] RUNNING 12/37: saw 3/15: down   (STOP = S)
+19:18:21 [running ] RUNNING 13/37: saw 4/15: up   (STOP = S)
+19:18:22 [running ] RUNNING 14/37: saw 4/15: down   (STOP = S)
+19:18:23 [running ] RUNNING 15/37: saw 5/15: up   (STOP = S)
+19:18:25 [running ] RUNNING 16/37: saw 5/15: down   (STOP = S)
+19:18:26 [running ] RUNNING 17/37: saw 6/15: up   (STOP = S)
+19:18:28 [running ] RUNNING 18/37: saw 6/15: down   (STOP = S)
+19:18:29 [running ] RUNNING 19/37: saw 7/15: up   (STOP = S)
+19:18:31 [running ] RUNNING 20/37: saw 7/15: down   (STOP = S)
+19:18:32 [running ] RUNNING 21/37: saw 8/15: up   (STOP = S)
+19:18:34 [running ] RUNNING 22/37: saw 8/15: down   (STOP = S)
+19:18:35 [running ] RUNNING 23/37: saw 9/15: up   (STOP = S)
+19:18:37 [running ] RUNNING 24/37: saw 9/15: down   (STOP = S)
+19:18:38 [running ] RUNNING 25/37: saw 10/15: up   (STOP = S)
+19:18:40 [running ] RUNNING 26/37: saw 10/15: down   (STOP = S)
+19:18:41 [running ] RUNNING 27/37: saw 11/15: up   (STOP = S)
+19:18:42 [running ] RUNNING 28/37: saw 11/15: down   (STOP = S)
+19:18:44 [running ] RUNNING 29/37: saw 12/15: up   (STOP = S)
+19:18:45 [running ] RUNNING 30/37: saw 12/15: down   (STOP = S)
+19:18:47 [running ] RUNNING 31/37: saw 13/15: up   (STOP = S)
+19:18:48 [running ] RUNNING 32/37: saw 13/15: down   (STOP = S)
+19:18:50 [running ] RUNNING 33/37: saw 14/15: up   (STOP = S)
+19:18:51 [running ] RUNNING 34/37: saw 14/15: down   (STOP = S)
+19:18:53 [running ] RUNNING 35/37: saw 15/15: up   (STOP = S)
+19:18:54 [running ] RUNNING 36/37: saw 15/15: down   (STOP = S)
+19:18:56 [running ] RUNNING 37/37: lift 20 mm above B   (STOP = S)
+19:18:58 [idle    ] CUT DONE (knife 20 mm above B). C = new cut
+19:22:17 [idle    ] wrist target roll -42, pitch +20, yaw +29 (orange ghost) - MOVE WRIST to go there
+19:22:20 [idle    ] wrist target roll -42, pitch +60, yaw +29 (orange ghost) - MOVE WRIST to go there
+19:22:24 [idle    ] wrist target roll -42, pitch +60, yaw +4 (orange ghost) - MOVE WRIST to go there
+19:22:29 [idle    ] wrist target roll -42, pitch +60, yaw +35 (orange ghost) - MOVE WRIST to go there
+19:22:32 [idle    ] GO ignored: no checked plan (state 'idle'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+19:22:37 [idle    ] GO ignored: no checked plan (state 'idle'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+19:22:38 [idle    ] GO ignored: no checked plan (state 'idle'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+19:22:51 [idle    ] wrist at roll -41, pitch +58, yaw +35 deg (any plan must be re-made: C)
+19:22:56 [idle    ] CUT button pressed
+19:22:56 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:23:00 [pickA   ] right-click at display (1448, 540) in the CAMERA panel
+19:23:00 [pickB   ] RIGHT-CLICK point B
+19:23:01 [pickB   ] right-click at display (1439, 631) in the CAMERA panel
+19:23:01 [checking] checking the plan with the controller...
+19:23:01 [checking] checking the plan with the controller...
+19:23:03 [checking] right-click ignored: press CUT first (state 'checking')
+19:23:03 [checking] right-click ignored: press CUT first (state 'checking')
+19:23:03 [checking] right-click ignored: press CUT first (state 'checking')
+19:23:05 [ready   ] PLAN OK: wrist -> -41/-42/-33 (blade 0.1 deg from vertical), then a CHECK pause; cut 23 mm, 5 mm deep, 16 saw strokes of 3 mm, left gripper 99 mm away.  GO = start,  X = cancel
+19:23:05 [ready   ] right-click ignored: press CUT first (state 'ready')
+19:23:05 [ready   ] right-click ignored: press CUT first (state 'ready')
+19:23:05 [ready   ] right-click ignored: press CUT first (state 'ready')
+19:23:05 [ready   ] right-click ignored: press CUT first (state 'ready')
+19:23:08 [ready   ] GO pressed: starting
+19:23:08 [running ] RUNNING 1/38: wrist: blade straight down   (STOP = S)
+19:23:18 [running ] RUNNING 2/38: CHECK the real blade   (STOP = S)
+19:23:18 [confirm ] CHECK: is the REAL blade pointing straight down and on the gold line in the camera panel? GO = yes, continue the cut;  X = no, abort (the wrist stays)
+19:23:21 [confirm ] confirmed: continuing the cut
+19:23:21 [running ] RUNNING 3/38: approach: 20 mm above A   (STOP = S)
+19:23:22 [running ] RUNNING 4/38: down to 2 mm above A   (STOP = S)
+19:23:24 [running ] RUNNING 5/38: PLUNGE 5 mm at A   (STOP = S)
+19:23:26 [running ] RUNNING 6/38: saw 1/16: up   (STOP = S)
+19:23:27 [running ] RUNNING 7/38: saw 1/16: down   (STOP = S)
+19:23:29 [running ] RUNNING 8/38: saw 2/16: up   (STOP = S)
+19:23:30 [running ] RUNNING 9/38: saw 2/16: down   (STOP = S)
+19:23:32 [running ] RUNNING 10/38: saw 3/16: up   (STOP = S)
+19:23:33 [running ] RUNNING 11/38: saw 3/16: down   (STOP = S)
+19:23:35 [running ] RUNNING 12/38: saw 4/16: up   (STOP = S)
+19:23:36 [running ] RUNNING 13/38: saw 4/16: down   (STOP = S)
+19:23:38 [running ] RUNNING 14/38: saw 5/16: up   (STOP = S)
+19:23:39 [running ] RUNNING 15/38: saw 5/16: down   (STOP = S)
+19:23:41 [running ] RUNNING 16/38: saw 6/16: up   (STOP = S)
+19:23:42 [running ] RUNNING 17/38: saw 6/16: down   (STOP = S)
+19:23:44 [running ] RUNNING 18/38: saw 7/16: up   (STOP = S)
+19:23:45 [running ] RUNNING 19/38: saw 7/16: down   (STOP = S)
+19:23:47 [running ] RUNNING 20/38: saw 8/16: up   (STOP = S)
+19:23:48 [stopped ] STOP sent (arm ResetRobot, wrist hold). U = lift the knife,  C = new cut
+19:23:49 [stopped ] STOP sent (arm ResetRobot, wrist hold). U = lift the knife,  C = new cut
+19:23:49 [stopped ] STOP sent (arm ResetRobot, wrist hold). U = lift the knife,  C = new cut
+19:23:49 [stopped ] STOPPED: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped)).  U = lift the knife,  C = new cut
+19:29:15 [idle    ] press C to pick a cut
+19:29:15 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:29:15 [pickB   ] RIGHT-CLICK point B
+19:29:15 [checking] checking the plan with the controller...
+19:29:15 [checking] checking the plan with the controller...
+19:29:19 [ready   ] PLAN OK: wrist -> +47/-41/+30 (blade down, edge along the line), then a CHECK pause; cutting B->A (so the edge can face the cut); cut 21 mm, 5 mm deep, 15 saw strokes of 3 mm, left gripper 111 mm away.  GO = start,  X = cancel
+19:29:19 [idle    ] press C to pick a cut
+19:29:19 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:29:19 [pickB   ] RIGHT-CLICK point B
+19:29:19 [checking] checking the plan with the controller...
+19:29:19 [checking] checking the plan with the controller...
+19:29:24 [ready   ] PLAN OK: wrist -> +47/-41/+30 (blade down, edge along the line), then a CHECK pause; cut 21 mm, 5 mm deep, 15 saw strokes of 3 mm, left gripper 111 mm away.  GO = start,  X = cancel
+19:29:35 [idle    ] press C to pick a cut
+19:31:50 [idle    ] CUT button pressed
+19:31:50 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:32:02 [pickA   ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+19:32:03 [pickA   ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:32:03 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:03 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:04 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:04 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:04 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:04 [pickA   ] lift failed: SpeedFactor(5): no valid reply after 3 tries (SpeedFactor(5): empty reply (dashboard busy or connection dropped))
+19:32:04 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:04 [pickA   ] lift failed: GetAngle(): no valid reply after 3 tries (GetAngle(): empty reply (dashboard busy or connection dropped))
+19:32:05 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:05 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:05 [pickA   ] lift failed: InverseSolution(13.2233,-451.4166,511.8798,-87.0000,-38.0000,175.0000,0,0,1,-68.2588,-30.5884,-82.0425,115.4076,65.1110,-39.2440): no valid reply after 3 tries (InverseSolution(13.2233,-451.4166,511.8798,-87.0000,-38.0000,175.0000,0,0,1,-68.2588,-30.5884,-82.0425,115.4076,65.1110,-39.2440): empty reply (dashboard busy or connection dropped))
+19:32:05 [pickA   ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+19:32:05 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:05 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:05 [pickA   ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:32:05 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:05 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:05 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:05 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:05 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:05 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:06 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:06 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:06 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:06 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:06 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:06 [pickA   ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+19:32:06 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:06 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:06 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:06 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:06 [pickA   ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+19:32:07 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:07 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:07 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:07 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:07 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:07 [pickA   ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:32:07 [pickA   ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:32:07 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:07 [pickA   ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:32:07 [pickA   ] lift failed: InverseSolution(12.7167,-451.6119,521.6338,-87.0000,-38.0000,175.0000,0,0,1,-68.3521,-29.8656,-80.5177,113.1577,65.2037,-39.2389): no valid reply after 3 tries (InverseSolution(12.7167,-451.6119,521.6338,-87.0000,-38.0000,175.0000,0,0,1,-68.3521,-29.8656,-80.5177,113.1577,65.2037,-39.2389): empty reply (dashboard busy or connection dropped))
+19:32:08 [pickA   ] lift failed: arrival NOT confirmed: the arm is 3.1 mm from the target (Sync reply 0,{},Sync();)
+19:32:08 [pickA   ] lifted 10 mm. C = new cut
+19:33:48 [pickA   ] CUT button pressed
+19:33:48 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:33:49 [pickA   ] right-click at display (1385, 557) in the CAMERA panel
+19:33:49 [pickB   ] RIGHT-CLICK point B
+19:33:50 [pickB   ] right-click at display (1475, 605) in the CAMERA panel
+19:33:50 [checking] checking the plan with the controller...
+19:33:50 [checking] checking the plan with the controller...
+19:33:54 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:33:54 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:33:56 [ready   ] PLAN OK: wrist -> -43/-38/-34 (blade down, edge along the line), then a CHECK pause; cut 25 mm, 5 mm deep, 17 saw strokes of 3 mm, left gripper 97 mm away.  GO = start,  X = cancel
+19:34:07 [ready   ] GO pressed: starting
+19:34:07 [running ] RUNNING 1/40: wrist: blade straight down   (STOP = S)
+19:34:08 [running ] RUNNING 2/40: CHECK the real blade   (STOP = S)
+19:34:08 [confirm ] CHECK: is the REAL blade straight down, on the gold line, and its cutting EDGE facing along the cyan arrow (towards B)?  GO = yes, continue;  X = no, abort (then BLADE 90 if the edge is turned)
+19:34:15 [confirm ] confirmed: continuing the cut
+19:34:15 [running ] RUNNING 3/40: approach: 20 mm above A   (STOP = S)
+19:34:17 [running ] RUNNING 4/40: down to 2 mm above A   (STOP = S)
+19:34:18 [running ] RUNNING 5/40: PLUNGE 5 mm at A   (STOP = S)
+19:34:20 [running ] RUNNING 6/40: saw 1/17: up   (STOP = S)
+19:34:22 [running ] RUNNING 7/40: saw 1/17: down   (STOP = S)
+19:34:23 [running ] RUNNING 8/40: saw 2/17: up   (STOP = S)
+19:34:25 [running ] RUNNING 9/40: saw 2/17: down   (STOP = S)
+19:34:26 [running ] RUNNING 10/40: saw 3/17: up   (STOP = S)
+19:34:27 [running ] RUNNING 11/40: saw 3/17: down   (STOP = S)
+19:34:29 [running ] RUNNING 12/40: saw 4/17: up   (STOP = S)
+19:34:30 [running ] RUNNING 13/40: saw 4/17: down   (STOP = S)
+19:34:32 [running ] RUNNING 14/40: saw 5/17: up   (STOP = S)
+19:34:33 [running ] RUNNING 15/40: saw 5/17: down   (STOP = S)
+19:34:35 [running ] RUNNING 16/40: saw 6/17: up   (STOP = S)
+19:34:36 [running ] RUNNING 17/40: saw 6/17: down   (STOP = S)
+19:34:38 [running ] RUNNING 18/40: saw 7/17: up   (STOP = S)
+19:34:39 [running ] RUNNING 19/40: saw 7/17: down   (STOP = S)
+19:34:41 [running ] RUNNING 20/40: saw 8/17: up   (STOP = S)
+19:34:42 [running ] RUNNING 21/40: saw 8/17: down   (STOP = S)
+19:34:44 [running ] RUNNING 22/40: saw 9/17: up   (STOP = S)
+19:34:45 [running ] RUNNING 23/40: saw 9/17: down   (STOP = S)
+19:34:47 [running ] RUNNING 24/40: saw 10/17: up   (STOP = S)
+19:34:48 [running ] RUNNING 25/40: saw 10/17: down   (STOP = S)
+19:34:49 [running ] RUNNING 26/40: saw 11/17: up   (STOP = S)
+19:34:51 [running ] RUNNING 27/40: saw 11/17: down   (STOP = S)
+19:34:52 [running ] RUNNING 28/40: saw 12/17: up   (STOP = S)
+19:34:54 [running ] RUNNING 29/40: saw 12/17: down   (STOP = S)
+19:34:55 [running ] RUNNING 30/40: saw 13/17: up   (STOP = S)
+19:34:57 [running ] RUNNING 31/40: saw 13/17: down   (STOP = S)
+19:34:58 [running ] RUNNING 32/40: saw 14/17: up   (STOP = S)
+19:35:00 [running ] RUNNING 33/40: saw 14/17: down   (STOP = S)
+19:35:01 [running ] RUNNING 34/40: saw 15/17: up   (STOP = S)
+19:35:03 [running ] RUNNING 35/40: saw 15/17: down   (STOP = S)
+19:35:04 [running ] RUNNING 36/40: saw 16/17: up   (STOP = S)
+19:35:06 [running ] RUNNING 37/40: saw 16/17: down   (STOP = S)
+19:35:07 [running ] RUNNING 38/40: saw 17/17: up   (STOP = S)
+19:35:09 [running ] RUNNING 39/40: saw 17/17: down   (STOP = S)
+19:35:10 [running ] RUNNING 40/40: lift 20 mm above B   (STOP = S)
+19:35:12 [idle    ] CUT DONE (knife 20 mm above B). C = new cut
+19:41:04 [idle    ] press C to pick a cut
+19:41:04 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:41:04 [pickB   ] RIGHT-CLICK point B
+19:41:04 [checking] checking the plan with the controller...
+19:41:04 [checking] checking the plan with the controller...
+19:41:12 [idle    ] PLAN REFUSED: no safe grasp point: 15 mm/0.50: off the sponge; 15 mm/0.35: collision at 'left: down 3 mm into the foam' (right tip - left tip 1 mm); 15 mm/0.65: off the sponge; 15 mm/0.20: collision at 'left: down 3 mm into the foam' (right tip - left tip 2 mm)
+19:41:24 [idle    ] press C to pick a cut
+19:41:24 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:41:24 [pickB   ] RIGHT-CLICK point B
+19:41:24 [checking] checking the plan with the controller...
+19:41:24 [checking] checking the plan with the controller...
+19:41:31 [idle    ] PLAN REFUSED: no safe grasp point: 15 mm/0.50: off the sponge; 15 mm/0.35: collision at 'left: down 3 mm into the foam' (right tip - left tip 1 mm); 15 mm/0.65: off the sponge; 15 mm/0.20: collision at 'left: down 3 mm into the foam' (right tip - left tip 2 mm); 15 mm/0.80: off the sponge; 20 mm/0.50: off the sponge; 20 mm/0.35: off the sponge; 20 mm/0.65: off the sponge; 20 mm/0.20: off the sponge; 20 mm/0.80: off the sponge; 25 mm/0.50: off the sponge; 25 mm/0.35: off the sponge; 25 mm/0.65: off the sponge; 25 mm/0.20: off the sponge; 25 mm/0.80: off the sponge
+19:42:01 [idle    ] press C to pick a cut
+19:42:01 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:42:01 [pickB   ] RIGHT-CLICK point B
+19:42:01 [checking] checking the plan with the controller...
+19:42:01 [checking] checking the plan with the controller...
+19:42:16 [ready   ] PLAN OK: wrist -> +47/-41/+30 (blade down, edge along the line), then a CHECK pause; cut 21 mm, 5 mm deep, 15 saw strokes of 3 mm, LEFT grasps 13 mm beside the line (left arm's side) (after moving to its bent-elbow posture); closest approach of the arms 11 mm (tip/shaft).  GO = start,  X = cancel
+19:42:17 [ready   ] GO pressed: starting
+19:42:17 [running ] RUNNING 1/47: lift straight up to 40 mm above the sponge   (STOP = S)
+19:42:17 [running ] RUNNING 2/47: wrist: blade straight down   (STOP = S)
+19:42:17 [running ] RUNNING 3/47: CHECK the real blade   (STOP = S)
+19:42:17 [confirm ] CHECK: is the REAL blade straight down, on the gold line, and its cutting EDGE facing along the cyan arrow (towards B)?  GO = yes, continue;  X = no, abort (then BLADE 90 if the edge is turned)
+19:42:18 [confirm ] confirmed: continuing the cut
+19:42:18 [running ] RUNNING 4/47: left: joint move to the bent-elbow posture   (STOP = S)
+19:42:18 [running ] RUNNING 5/47: left wrist: jaws straight down, along the line   (STOP = S)
+19:42:19 [running ] RUNNING 6/47: left: open the jaws   (STOP = S)
+19:42:19 [running ] RUNNING 7/47: left: approach 15 mm above the grasp point   (STOP = S)
+19:42:19 [running ] RUNNING 8/47: left: down 3 mm into the foam   (STOP = S)
+19:42:19 [running ] RUNNING 9/47: left: CLOSE (grasp the foam)   (STOP = S)
+19:42:20 [running ] RUNNING 10/47: left: lift 2 mm (hold)   (STOP = S)
+19:42:20 [running ] RUNNING 11/47: approach: 15 mm above A   (STOP = S)
+19:42:20 [running ] RUNNING 12/47: down to 2 mm above A   (STOP = S)
+19:42:21 [running ] RUNNING 13/47: PLUNGE 5 mm at A   (STOP = S)
+19:42:21 [running ] RUNNING 14/47: saw 1/15: up   (STOP = S)
+19:42:21 [running ] RUNNING 15/47: saw 1/15: down   (STOP = S)
+19:42:22 [running ] RUNNING 16/47: saw 2/15: up   (STOP = S)
+19:42:22 [running ] RUNNING 17/47: saw 2/15: down   (STOP = S)
+19:42:22 [running ] RUNNING 18/47: saw 3/15: up   (STOP = S)
+19:42:22 [running ] RUNNING 19/47: saw 3/15: down   (STOP = S)
+19:42:23 [running ] RUNNING 20/47: saw 4/15: up   (STOP = S)
+19:42:23 [running ] RUNNING 21/47: saw 4/15: down   (STOP = S)
+19:42:23 [running ] RUNNING 22/47: saw 5/15: up   (STOP = S)
+19:42:24 [running ] RUNNING 23/47: saw 5/15: down   (STOP = S)
+19:42:24 [running ] RUNNING 24/47: saw 6/15: up   (STOP = S)
+19:42:24 [running ] RUNNING 25/47: saw 6/15: down   (STOP = S)
+19:42:25 [running ] RUNNING 26/47: saw 7/15: up   (STOP = S)
+19:42:25 [running ] RUNNING 27/47: saw 7/15: down   (STOP = S)
+19:42:25 [running ] RUNNING 28/47: saw 8/15: up   (STOP = S)
+19:42:25 [running ] RUNNING 29/47: saw 8/15: down   (STOP = S)
+19:42:26 [running ] RUNNING 30/47: saw 9/15: up   (STOP = S)
+19:42:26 [running ] RUNNING 31/47: saw 9/15: down   (STOP = S)
+19:42:26 [running ] RUNNING 32/47: saw 10/15: up   (STOP = S)
+19:42:27 [running ] RUNNING 33/47: saw 10/15: down   (STOP = S)
+19:42:27 [running ] RUNNING 34/47: saw 11/15: up   (STOP = S)
+19:42:27 [running ] RUNNING 35/47: saw 11/15: down   (STOP = S)
+19:42:28 [running ] RUNNING 36/47: saw 12/15: up   (STOP = S)
+19:42:28 [running ] RUNNING 37/47: saw 12/15: down   (STOP = S)
+19:42:28 [running ] RUNNING 38/47: saw 13/15: up   (STOP = S)
+19:42:28 [running ] RUNNING 39/47: saw 13/15: down   (STOP = S)
+19:42:29 [running ] RUNNING 40/47: saw 14/15: up   (STOP = S)
+19:42:29 [running ] RUNNING 41/47: saw 14/15: down   (STOP = S)
+19:42:29 [running ] RUNNING 42/47: saw 15/15: up   (STOP = S)
+19:42:30 [running ] RUNNING 43/47: saw 15/15: down   (STOP = S)
+19:42:30 [running ] RUNNING 44/47: lift 15 mm above B   (STOP = S)
+19:42:30 [running ] RUNNING 45/47: left: open (release)   (STOP = S)
+19:42:31 [running ] RUNNING 46/47: left: lift 20 mm away   (STOP = S)
+19:42:31 [running ] RUNNING 47/47: left: close the jaws   (STOP = S)
+19:42:31 [idle    ] CUT DONE (knife 15 mm above B). C = new cut
+19:42:31 [idle    ] press C to pick a cut
+19:42:31 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:42:31 [pickB   ] RIGHT-CLICK point B
+19:42:31 [checking] checking the plan with the controller...
+19:42:31 [checking] checking the plan with the controller...
+19:42:47 [ready   ] PLAN OK: wrist -> -85/-1/-49 (blade down, edge along the line), then a CHECK pause; cutting B->A (so the edge can face the cut); cut 24 mm, 5 mm deep, 17 saw strokes of 3 mm, LEFT grasps 13 mm beside the line (left arm's side) (after moving to its bent-elbow posture); closest approach of the arms 11 mm (tip/shaft).  GO = start,  X = cancel
+19:42:47 [ready   ] GO pressed: starting
+19:42:47 [running ] RUNNING 1/51: lift straight up to 40 mm above the sponge   (STOP = S)
+19:42:47 [running ] RUNNING 2/51: wrist: blade straight down   (STOP = S)
+19:42:48 [running ] RUNNING 3/51: CHECK the real blade   (STOP = S)
+19:42:48 [confirm ] CHECK: is the REAL blade straight down, on the gold line, and its cutting EDGE facing along the cyan arrow (towards B)?  GO = yes, continue;  X = no, abort (then BLADE 90 if the edge is turned)
+19:42:48 [confirm ] confirmed: continuing the cut
+19:42:48 [running ] RUNNING 4/51: left: joint move to the bent-elbow posture   (STOP = S)
+19:42:48 [running ] RUNNING 5/51: left wrist: jaws straight down, along the line   (STOP = S)
+19:42:49 [running ] RUNNING 6/51: left: open the jaws   (STOP = S)
+19:42:49 [running ] RUNNING 7/51: left: approach 15 mm above the grasp point   (STOP = S)
+19:42:50 [running ] RUNNING 8/51: left: down 3 mm into the foam   (STOP = S)
+19:42:50 [running ] RUNNING 9/51: left: CLOSE (grasp the foam)   (STOP = S)
+19:42:50 [running ] RUNNING 10/51: left: lift 2 mm (hold)   (STOP = S)
+19:42:50 [running ] RUNNING 11/51: approach: 20 mm above A   (STOP = S)
+19:42:51 [running ] RUNNING 12/51: down to 2 mm above A   (STOP = S)
+19:42:51 [running ] RUNNING 13/51: PLUNGE 5 mm at A   (STOP = S)
+19:42:51 [running ] RUNNING 14/51: saw 1/17: up   (STOP = S)
+19:42:52 [running ] RUNNING 15/51: saw 1/17: down   (STOP = S)
+19:42:52 [running ] RUNNING 16/51: saw 2/17: up   (STOP = S)
+19:42:52 [running ] RUNNING 17/51: saw 2/17: down   (STOP = S)
+19:42:53 [running ] RUNNING 18/51: saw 3/17: up   (STOP = S)
+19:42:53 [running ] RUNNING 19/51: saw 3/17: down   (STOP = S)
+19:42:53 [running ] RUNNING 20/51: saw 4/17: up   (STOP = S)
+19:42:53 [running ] RUNNING 21/51: saw 4/17: down   (STOP = S)
+19:42:54 [running ] RUNNING 22/51: saw 5/17: up   (STOP = S)
+19:42:54 [running ] RUNNING 23/51: saw 5/17: down   (STOP = S)
+19:42:54 [running ] RUNNING 24/51: saw 6/17: up   (STOP = S)
+19:42:55 [running ] RUNNING 25/51: saw 6/17: down   (STOP = S)
+19:42:55 [running ] RUNNING 26/51: saw 7/17: up   (STOP = S)
+19:42:55 [running ] RUNNING 27/51: saw 7/17: down   (STOP = S)
+19:42:56 [running ] RUNNING 28/51: saw 8/17: up   (STOP = S)
+19:42:56 [running ] RUNNING 29/51: saw 8/17: down   (STOP = S)
+19:42:56 [running ] RUNNING 30/51: saw 9/17: up   (STOP = S)
+19:42:56 [running ] RUNNING 31/51: saw 9/17: down   (STOP = S)
+19:42:57 [running ] RUNNING 32/51: saw 10/17: up   (STOP = S)
+19:42:57 [running ] RUNNING 33/51: saw 10/17: down   (STOP = S)
+19:42:57 [running ] RUNNING 34/51: saw 11/17: up   (STOP = S)
+19:42:58 [running ] RUNNING 35/51: saw 11/17: down   (STOP = S)
+19:42:58 [running ] RUNNING 36/51: saw 12/17: up   (STOP = S)
+19:42:58 [running ] RUNNING 37/51: saw 12/17: down   (STOP = S)
+19:42:59 [running ] RUNNING 38/51: saw 13/17: up   (STOP = S)
+19:42:59 [running ] RUNNING 39/51: saw 13/17: down   (STOP = S)
+19:42:59 [running ] RUNNING 40/51: saw 14/17: up   (STOP = S)
+19:42:59 [running ] RUNNING 41/51: saw 14/17: down   (STOP = S)
+19:43:00 [running ] RUNNING 42/51: saw 15/17: up   (STOP = S)
+19:43:00 [running ] RUNNING 43/51: saw 15/17: down   (STOP = S)
+19:43:00 [running ] RUNNING 44/51: saw 16/17: up   (STOP = S)
+19:43:01 [running ] RUNNING 45/51: saw 16/17: down   (STOP = S)
+19:43:01 [running ] RUNNING 46/51: saw 17/17: up   (STOP = S)
+19:43:01 [running ] RUNNING 47/51: saw 17/17: down   (STOP = S)
+19:43:02 [running ] RUNNING 48/51: lift 20 mm above B   (STOP = S)
+19:43:02 [running ] RUNNING 49/51: left: open (release)   (STOP = S)
+19:43:02 [running ] RUNNING 50/51: left: lift 20 mm away   (STOP = S)
+19:43:02 [running ] RUNNING 51/51: left: close the jaws   (STOP = S)
+19:43:03 [idle    ] CUT DONE (knife 20 mm above B). C = new cut
+19:43:34 [idle    ] press C to pick a cut
+19:43:34 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:43:34 [pickB   ] RIGHT-CLICK point B
+19:43:34 [checking] checking the plan with the controller...
+19:43:34 [checking] checking the plan with the controller...
+19:43:48 [ready   ] PLAN OK: wrist -> +47/-41/+30 (blade down, edge along the line), then a CHECK pause; cut 21 mm, 5 mm deep, 15 saw strokes of 3 mm, LEFT grasps 13 mm beside the line (left arm's side) (after moving to its bent-elbow posture); closest approach of the arms 11 mm (tip/shaft).  GO = start,  X = cancel
+19:43:48 [ready   ] GO pressed: starting
+19:43:48 [running ] RUNNING 1/48: lift straight up to 40 mm above the sponge   (STOP = S)
+19:43:48 [running ] RUNNING 2/48: wrist: blade straight down   (STOP = S)
+19:43:48 [running ] RUNNING 3/48: CHECK the real blade   (STOP = S)
+19:43:48 [confirm ] CHECK: is the REAL blade straight down, on the gold line, and its cutting EDGE facing along the cyan arrow (towards B)?  GO = yes, continue;  X = no, abort (then BLADE 90 if the edge is turned)
+19:43:49 [confirm ] confirmed: continuing the cut
+19:43:49 [running ] RUNNING 4/48: left: joint move to the bent-elbow posture   (STOP = S)
+19:43:49 [running ] RUNNING 5/48: left wrist: jaws straight down, along the line   (STOP = S)
+19:43:50 [running ] RUNNING 6/48: left: open the jaws   (STOP = S)
+19:43:50 [running ] RUNNING 7/48: left: approach 15 mm above the grasp point   (STOP = S)
+19:43:50 [running ] RUNNING 8/48: left: down 3 mm into the foam   (STOP = S)
+19:43:50 [running ] RUNNING 9/48: left: CLOSE (grasp the foam)   (STOP = S)
+19:43:51 [running ] RUNNING 10/48: left: lift 2 mm (hold)   (STOP = S)
+19:43:51 [running ] RUNNING 11/48: CHECK the left grip   (STOP = S)
+19:43:51 [confirm ] CHECK: is the LEFT gripper holding the foam beside the line (orange circle), jaws closed along the line, clear of the knife?  GO = yes, start cutting;  X = no, abort (STOP first if it must not stay)
+19:43:51 [confirm ] confirmed: continuing the cut
+19:43:51 [running ] RUNNING 12/48: approach: 20 mm above A   (STOP = S)
+19:43:51 [running ] RUNNING 13/48: down to 2 mm above A   (STOP = S)
+19:43:52 [running ] RUNNING 14/48: PLUNGE 5 mm at A   (STOP = S)
+19:43:52 [running ] RUNNING 15/48: saw 1/15: up   (STOP = S)
+19:43:52 [running ] RUNNING 16/48: saw 1/15: down   (STOP = S)
+19:43:53 [running ] RUNNING 17/48: saw 2/15: up   (STOP = S)
+19:43:53 [running ] RUNNING 18/48: saw 2/15: down   (STOP = S)
+19:43:53 [running ] RUNNING 19/48: saw 3/15: up   (STOP = S)
+19:43:54 [running ] RUNNING 20/48: saw 3/15: down   (STOP = S)
+19:43:54 [running ] RUNNING 21/48: saw 4/15: up   (STOP = S)
+19:43:54 [running ] RUNNING 22/48: saw 4/15: down   (STOP = S)
+19:43:54 [running ] RUNNING 23/48: saw 5/15: up   (STOP = S)
+19:43:55 [running ] RUNNING 24/48: saw 5/15: down   (STOP = S)
+19:43:55 [running ] RUNNING 25/48: saw 6/15: up   (STOP = S)
+19:43:55 [running ] RUNNING 26/48: saw 6/15: down   (STOP = S)
+19:43:56 [running ] RUNNING 27/48: saw 7/15: up   (STOP = S)
+19:43:56 [running ] RUNNING 28/48: saw 7/15: down   (STOP = S)
+19:43:56 [running ] RUNNING 29/48: saw 8/15: up   (STOP = S)
+19:43:57 [running ] RUNNING 30/48: saw 8/15: down   (STOP = S)
+19:43:57 [running ] RUNNING 31/48: saw 9/15: up   (STOP = S)
+19:43:57 [running ] RUNNING 32/48: saw 9/15: down   (STOP = S)
+19:43:58 [running ] RUNNING 33/48: saw 10/15: up   (STOP = S)
+19:43:58 [running ] RUNNING 34/48: saw 10/15: down   (STOP = S)
+19:43:58 [running ] RUNNING 35/48: saw 11/15: up   (STOP = S)
+19:43:58 [running ] RUNNING 36/48: saw 11/15: down   (STOP = S)
+19:43:59 [running ] RUNNING 37/48: saw 12/15: up   (STOP = S)
+19:43:59 [running ] RUNNING 38/48: saw 12/15: down   (STOP = S)
+19:43:59 [running ] RUNNING 39/48: saw 13/15: up   (STOP = S)
+19:44:00 [running ] RUNNING 40/48: saw 13/15: down   (STOP = S)
+19:44:00 [running ] RUNNING 41/48: saw 14/15: up   (STOP = S)
+19:44:00 [running ] RUNNING 42/48: saw 14/15: down   (STOP = S)
+19:44:01 [running ] RUNNING 43/48: saw 15/15: up   (STOP = S)
+19:44:01 [running ] RUNNING 44/48: saw 15/15: down   (STOP = S)
+19:44:01 [running ] RUNNING 45/48: lift 20 mm above B   (STOP = S)
+19:44:01 [running ] RUNNING 46/48: left: open (release)   (STOP = S)
+19:44:02 [running ] RUNNING 47/48: left: lift 20 mm away   (STOP = S)
+19:44:02 [running ] RUNNING 48/48: left: close the jaws   (STOP = S)
+19:44:02 [idle    ] CUT DONE (knife 20 mm above B). C = new cut
+19:44:06 [idle    ] press C to pick a cut
+19:44:16 [idle    ] CUT button pressed
+19:44:16 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:44:19 [pickA   ] right-click at display (1367, 583) in the CAMERA panel
+19:44:19 [pickB   ] RIGHT-CLICK point B
+19:44:20 [pickB   ] right-click at display (1476, 542) in the CAMERA panel
+19:44:20 [checking] checking the plan with the controller...
+19:44:20 [checking] checking the plan with the controller...
+19:44:23 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:44:23 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:44:28 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:44:30 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:44:33 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:44:44 [idle    ] PLAN REFUSED: no safe grasp point (19 tried: 11 mm/0.50: collision at 'saw 2/19: down' (right wrist - left shaft -9 mm); 11 mm/0.35: collision at 'PLUNGE 5 mm at A' (right wrist - left shaft -9 mm); 11 mm/0.65: collision at 'saw 5/19: down' (right wrist - left shaft -9 mm))
+19:44:48 [idle    ] CUT button pressed
+19:44:48 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:44:50 [pickA   ] right-click at display (1424, 546) in the CAMERA panel
+19:44:50 [pickB   ] RIGHT-CLICK point B
+19:44:51 [pickB   ] right-click at display (1415, 632) in the CAMERA panel
+19:44:51 [checking] checking the plan with the controller...
+19:44:51 [checking] checking the plan with the controller...
+19:44:54 [checking] right-click ignored: press CUT first (state 'checking')
+19:44:54 [checking] right-click ignored: press CUT first (state 'checking')
+19:44:57 [ready   ] PLAN OK: wrist -> -90/+7/-49 (blade down, edge along the line), then a CHECK pause; cut 22 mm, 5 mm deep, 15 saw strokes of 3 mm, LEFT grasps 11 mm beside the line (left arm's side) (after moving to its bent-elbow posture); closest approach of the arms 10 mm (tip/shaft).  GO = start,  X = cancel
+19:44:57 [ready   ] right-click ignored: press CUT first (state 'ready')
+19:44:57 [ready   ] GO pressed: starting
+19:44:57 [running ] GO ignored: no checked plan (state 'running'). It is already running.
+19:44:57 [running ] RUNNING 1/48: lift straight up to 40 mm above the sponge   (STOP = S)
+19:44:59 [running ] GO ignored: no checked plan (state 'running'). It is already running.
+19:44:59 [running ] RUNNING 2/48: wrist: blade straight down   (STOP = S)
+19:45:04 [running ] RUNNING 3/48: CHECK the real blade   (STOP = S)
+19:45:04 [confirm ] CHECK: is the REAL blade straight down, on the gold line, and its cutting EDGE facing along the cyan arrow (towards B)?  GO = yes, continue;  X = no, abort (then BLADE 90 if the edge is turned)
+19:45:10 [confirm ] confirmed: continuing the cut
+19:45:10 [running ] RUNNING 4/48: left: joint move to the bent-elbow posture   (STOP = S)
+19:45:38 [running ] RUNNING 5/48: left wrist: jaws straight down, along the line   (STOP = S)
+19:45:46 [running ] RUNNING 6/48: left: open the jaws   (STOP = S)
+19:45:48 [running ] RUNNING 7/48: left: approach 15 mm above the grasp point   (STOP = S)
+19:45:51 [running ] RUNNING 8/48: left: down 3 mm into the foam   (STOP = S)
+19:45:53 [running ] RUNNING 9/48: left: CLOSE (grasp the foam)   (STOP = S)
+19:46:05 [running ] RUNNING 10/48: left: lift 2 mm (hold)   (STOP = S)
+19:46:07 [running ] RUNNING 11/48: CHECK the left grip   (STOP = S)
+19:46:07 [confirm ] CHECK: is the LEFT gripper holding the foam beside the line (orange circle), jaws closed along the line, clear of the knife?  GO = yes, start cutting;  X = no, abort (STOP first if it must not stay)
+19:46:07 [confirm ] confirmed: continuing the cut
+19:46:07 [running ] RUNNING 12/48: approach: 20 mm above A   (STOP = S)
+19:46:09 [running ] RUNNING 13/48: down to 2 mm above A   (STOP = S)
+19:46:11 [running ] RUNNING 14/48: PLUNGE 5 mm at A   (STOP = S)
+19:46:13 [running ] RUNNING 15/48: saw 1/15: up   (STOP = S)
+19:46:14 [running ] RUNNING 16/48: saw 1/15: down   (STOP = S)
+19:46:16 [running ] RUNNING 17/48: saw 2/15: up   (STOP = S)
+19:46:17 [running ] RUNNING 18/48: saw 2/15: down   (STOP = S)
+19:46:19 [running ] RUNNING 19/48: saw 3/15: up   (STOP = S)
+19:46:20 [running ] RUNNING 20/48: saw 3/15: down   (STOP = S)
+19:46:22 [running ] RUNNING 21/48: saw 4/15: up   (STOP = S)
+19:46:23 [running ] RUNNING 22/48: saw 4/15: down   (STOP = S)
+19:46:25 [running ] RUNNING 23/48: saw 5/15: up   (STOP = S)
+19:46:26 [running ] RUNNING 24/48: saw 5/15: down   (STOP = S)
+19:46:28 [running ] RUNNING 25/48: saw 6/15: up   (STOP = S)
+19:46:29 [running ] RUNNING 26/48: saw 6/15: down   (STOP = S)
+19:46:31 [running ] RUNNING 27/48: saw 7/15: up   (STOP = S)
+19:46:32 [running ] RUNNING 28/48: saw 7/15: down   (STOP = S)
+19:46:34 [running ] RUNNING 29/48: saw 8/15: up   (STOP = S)
+19:46:35 [running ] RUNNING 30/48: saw 8/15: down   (STOP = S)
+19:46:37 [running ] RUNNING 31/48: saw 9/15: up   (STOP = S)
+19:46:38 [running ] RUNNING 32/48: saw 9/15: down   (STOP = S)
+19:46:40 [running ] RUNNING 33/48: saw 10/15: up   (STOP = S)
+19:46:41 [running ] RUNNING 34/48: saw 10/15: down   (STOP = S)
+19:46:43 [running ] RUNNING 35/48: saw 11/15: up   (STOP = S)
+19:46:44 [running ] RUNNING 36/48: saw 11/15: down   (STOP = S)
+19:46:46 [running ] RUNNING 37/48: saw 12/15: up   (STOP = S)
+19:46:47 [running ] RUNNING 38/48: saw 12/15: down   (STOP = S)
+19:46:49 [running ] RUNNING 39/48: saw 13/15: up   (STOP = S)
+19:46:50 [running ] RUNNING 40/48: saw 13/15: down   (STOP = S)
+19:46:52 [running ] RUNNING 41/48: saw 14/15: up   (STOP = S)
+19:46:53 [running ] RUNNING 42/48: saw 14/15: down   (STOP = S)
+19:46:55 [running ] RUNNING 43/48: saw 15/15: up   (STOP = S)
+19:46:56 [running ] RUNNING 44/48: saw 15/15: down   (STOP = S)
+19:46:58 [running ] RUNNING 45/48: lift 20 mm above B   (STOP = S)
+19:47:00 [running ] RUNNING 46/48: left: open (release)   (STOP = S)
+19:47:11 [running ] RUNNING 47/48: left: lift 20 mm away   (STOP = S)
+19:47:13 [running ] RUNNING 48/48: left: close the jaws   (STOP = S)
+19:47:25 [idle    ] CUT DONE (knife 20 mm above B). C = new cut
+19:47:26 [idle    ] CUT button pressed
+19:47:26 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:47:28 [pickA   ] right-click at display (1449, 623) in the CAMERA panel
+19:47:28 [pickB   ] RIGHT-CLICK point B
+19:47:30 [pickB   ] right-click at display (1462, 552) in the CAMERA panel
+19:47:30 [checking] checking the plan with the controller...
+19:47:30 [checking] checking the plan with the controller...
+19:47:32 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:47:36 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:47:41 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:48:02 [idle    ] PLAN REFUSED: no safe grasp point (36 tried: 11 mm/0.50: collision at 'wrist: blade straight down' (right tip - left shaft 3 mm); 11 mm/0.35: collision at 'wrist: blade straight down' (right tip - left shaft 3 mm); 11 mm/0.65: collision at 'wrist: blade straight down' (right tip - left shaft 3 mm))
+19:48:34 [idle    ] CUT button pressed
+19:48:34 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:48:36 [pickA   ] right-click at display (1441, 552) in the CAMERA panel
+19:48:36 [pickB   ] RIGHT-CLICK point B
+19:48:37 [pickB   ] right-click at display (1478, 620) in the CAMERA panel
+19:48:37 [checking] checking the plan with the controller...
+19:48:37 [checking] checking the plan with the controller...
+19:48:39 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:48:45 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:49:04 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:49:09 [ready   ] PLAN OK: wrist -> -69/-17/-47 (blade down, edge along the line), then a CHECK pause; cut 20 mm, 5 mm deep, 14 saw strokes of 3 mm, LEFT grasps 20 mm beside the line (left arm's side); closest approach of the arms 12 mm (tip/shaft).  GO = start,  X = cancel
+19:49:59 [ready   ] GO pressed: starting
+19:49:59 [running ] RUNNING 1/45: lift straight up to 40 mm above the sponge   (STOP = S)
+19:50:01 [running ] RUNNING 2/45: wrist: blade straight down   (STOP = S)
+19:50:04 [running ] RUNNING 3/45: CHECK the real blade   (STOP = S)
+19:50:04 [confirm ] CHECK: is the REAL blade straight down, on the gold line, and its cutting EDGE facing along the cyan arrow (towards B)?  GO = yes, continue;  X = no, abort (then BLADE 90 if the edge is turned)
+19:50:09 [confirm ] confirmed: continuing the cut
+19:50:09 [running ] RUNNING 4/45: left wrist: jaws straight down, along the line   (STOP = S)
+19:50:26 [running ] RUNNING 5/45: left: open the jaws   (STOP = S)
+19:50:28 [running ] RUNNING 6/45: left: approach 15 mm above the grasp point   (STOP = S)
+19:50:30 [running ] RUNNING 7/45: left: down 3 mm into the foam   (STOP = S)
+19:50:32 [stopped ] STOPPED: GetAngle(): no valid reply after 3 tries (GetAngle(): empty reply (dashboard busy or connection dropped)).  U = lift the knife,  C = new cut
+19:50:37 [stopped ] GO ignored: no checked plan (state 'stopped'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+19:50:46 [stopped ] GO ignored: no checked plan (state 'stopped'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+19:50:46 [stopped ] GO ignored: no checked plan (state 'stopped'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+19:50:48 [stopped ] GO ignored: no checked plan (state 'stopped'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+19:50:48 [stopped ] GO ignored: no checked plan (state 'stopped'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+19:50:48 [stopped ] GO ignored: no checked plan (state 'stopped'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+19:50:49 [stopped ] GO ignored: no checked plan (state 'stopped'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+19:50:51 [stopped ] CUT button pressed
+19:50:51 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:50:53 [pickA   ] right-click at display (1449, 558) in the CAMERA panel
+19:50:53 [pickB   ] RIGHT-CLICK point B
+19:50:54 [pickB   ] right-click at display (1525, 625) in the CAMERA panel
+19:50:54 [checking] checking the plan with the controller...
+19:50:54 [checking] checking the plan with the controller...
+19:50:56 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:51:16 [idle    ] PLAN REFUSED: no safe grasp point (20 tried: 11 mm/0.50: collision at 'saw 4/18: down' (right tip - left shaft -9 mm); 11 mm/0.35: collision at 'saw 2/18: up' (right tip - left shaft -9 mm); 11 mm/0.65: collision at 'saw 7/18: down' (right tip - left shaft -9 mm))
+19:53:22 [idle    ] GO ignored: no checked plan (state 'idle'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+19:53:26 [idle    ] CUT button pressed
+19:53:26 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+19:53:27 [pickA   ] right-click at display (1411, 537) in the CAMERA panel
+19:53:27 [pickA   ] that point is outside the sponge top (or < 3 mm from its edge): pick again
+19:53:28 [pickA   ] right-click at display (1514, 535) in the CAMERA panel
+19:53:28 [pickA   ] that point is outside the sponge top (or < 3 mm from its edge): pick again
+19:53:30 [pickA   ] right-click at display (1513, 541) in the CAMERA panel
+19:53:30 [pickB   ] RIGHT-CLICK point B
+19:53:32 [pickB   ] right-click at display (1520, 636) in the CAMERA panel
+19:53:32 [checking] checking the plan with the controller...
+19:53:32 [checking] checking the plan with the controller...
+19:53:35 [checking] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+19:53:35 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:35 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:36 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:36 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:37 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:37 [checking] lift failed: SpeedFactor(5): no valid reply after 3 tries (SpeedFactor(5): empty reply (dashboard busy or connection dropped))
+19:53:37 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:37 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:37 [checking] lift failed: SpeedFactor(5): no valid reply after 3 tries (SpeedFactor(5): empty reply (dashboard busy or connection dropped))
+19:53:37 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:37 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:37 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:37 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:37 [checking] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+19:53:38 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:38 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:38 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:38 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:38 [checking] lift failed: InverseSolution(11.5409,-470.7578,562.9037,-87.0000,-38.0000,175.0000,0,0,1,-69.5506,-32.1611,-68.4598,103.3692,66.3998,-39.1772): no valid reply after 3 tries (InverseSolution(11.5409,-470.7578,562.9037,-87.0000,-38.0000,175.0000,0,0,1,-69.5506,-32.1611,-68.4598,103.3692,66.3998,-39.1772): empty reply (dashboard busy or connection dropped))
+19:53:38 [checking] lift failed: arrival NOT confirmed: the arm is 12.3 mm from the target (Sync reply 0,{},Sync();)
+19:53:38 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:38 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:38 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:38 [checking] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:53:38 [checking] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:53:38 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:38 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:39 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:39 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:39 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:39 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:39 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:39 [checking] lift failed: GetAngle(): no valid reply after 3 tries (GetAngle(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: SpeedFactor(5): no valid reply after 3 tries (SpeedFactor(5): empty reply (dashboard busy or connection dropped))
+19:53:40 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:41 [checking] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+19:53:41 [checking] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:53:41 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:41 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:41 [checking] lift failed: ResetRobot(): no valid reply after 3 tries (ResetRobot(): empty reply (dashboard busy or connection dropped))
+19:53:41 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:41 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:41 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:41 [checking] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:53:41 [checking] lift failed: SpeedFactor(5): no valid reply after 3 tries (SpeedFactor(5): empty reply (dashboard busy or connection dropped))
+19:53:41 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:42 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:42 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:42 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:42 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:42 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:42 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:42 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:42 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+19:53:42 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:42 [checking] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:53:43 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:43 [checking] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+19:53:43 [checking] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:53:43 [checking] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:53:45 [checking] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+19:54:05 [idle    ] PLAN REFUSED: no safe grasp point (20 tried: 11 mm/0.50: collision at 'approach: 6 mm above A' (right tip - left shaft 0 mm); 11 mm/0.35: collision at 'approach: 6 mm above A' (right tip - left shaft 0 mm); 11 mm/0.65: collision at 'left: approach 15 mm above the grasp point' (right tip - left shaft -1 mm))
+12:06:48 [idle    ] press C to pick a cut
+12:07:11 [idle    ] press C to pick a cut
+12:07:11 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:07:11 [pickB   ] RIGHT-CLICK point B
+12:07:11 [checking] checking the plan with the controller...
+12:07:11 [checking] checking the plan with the controller...
+12:07:28 [idle    ] PLAN REFUSED: no safe grasp point (24 tried: 11 mm/0.50: collision at 'saw 2/16: down' (right wrist - left shaft -9 mm); 11 mm/0.35: collision at 'PLUNGE 5 mm at A' (right wrist - left shaft -9 mm); 11 mm/0.65: collision at 'saw 5/16: up' (right wrist - left shaft -9 mm))
+12:07:28 [idle    ] press C to pick a cut
+12:07:28 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:07:28 [pickB   ] RIGHT-CLICK point B
+12:07:28 [checking] checking the plan with the controller...
+12:07:28 [checking] checking the plan with the controller...
+12:07:43 [idle    ] PLAN REFUSED: no safe grasp point (24 tried: 11 mm/0.50: collision at 'saw 2/16: down' (right wrist - left shaft -9 mm); 11 mm/0.35: collision at 'PLUNGE 5 mm at A' (right wrist - left shaft -9 mm); 11 mm/0.65: collision at 'saw 5/16: up' (right wrist - left shaft -9 mm))
+12:08:13 [idle    ] press C to pick a cut
+12:08:13 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:08:13 [pickB   ] RIGHT-CLICK point B
+12:08:13 [checking] checking the plan with the controller...
+12:08:13 [checking] checking the plan with the controller...
+12:08:50 [idle    ] PLAN REFUSED: no safe grasp point (120 tried: turn +0, 11 mm/0.20: collision at 'PLUNGE 5 mm at A' (right wrist - left shaft -6 mm); turn +0, 13 mm/0.35: collision at 'PLUNGE 5 mm at A' (right wrist - left shaft -8 mm); turn +0, 11 mm/0.50: collision at 'saw 2/16: down' (right wrist - left shaft -9 mm))
+12:09:18 [idle    ] press C to pick a cut
+12:09:18 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:09:18 [pickB   ] RIGHT-CLICK point B
+12:09:18 [checking] checking the plan with the controller...
+12:09:18 [checking] checking the plan with the controller...
+12:10:27 [idle    ] PLAN REFUSED: no safe grasp point (264 tried: turn +0, 11 mm/0.20: collision at 'PLUNGE 5 mm at A' (right wrist - left shaft -6 mm); turn +0, 13 mm/0.35: collision at 'PLUNGE 5 mm at A' (right wrist - left shaft -8 mm); turn +0, 11 mm/0.50: collision at 'saw 2/16: down' (right wrist - left shaft -9 mm))
+12:10:34 [idle    ] press C to pick a cut
+12:10:56 [idle    ] right-click ignored: press CUT first (state 'idle')
+12:10:57 [idle    ] CUT button pressed
+12:10:57 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:10:58 [pickA   ] right-click at display (1360, 585) in the CAMERA panel
+12:10:58 [pickA   ] that point is outside the sponge top (or < 3 mm from its edge): pick again
+12:10:59 [pickA   ] right-click at display (1380, 579) in the CAMERA panel
+12:10:59 [pickB   ] RIGHT-CLICK point B
+12:11:01 [pickB   ] right-click at display (1524, 578) in the CAMERA panel
+12:11:01 [checking] checking the plan with the controller...
+12:11:01 [checking] checking the plan with the controller...
+12:11:02 [idle    ] PLAN REFUSED: no approach height from 20 to 6 mm works: 'approach: 6 mm above A': a joint would jump 22 deg (> 20)
+12:11:03 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:11:03 [pickB   ] RIGHT-CLICK point B
+12:11:03 [checking] checking the plan with the controller...
+12:11:03 [checking] checking the plan with the controller...
+12:11:03 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+12:11:06 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+12:11:13 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+12:12:00 [checking] CUT button pressed
+12:12:00 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:12:00 [pickA   ] CUT button pressed
+12:12:00 [idle    ] PLAN REFUSED: unsupported operand type(s) for +: 'NoneType' and 'float'
+12:12:00 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:12:03 [pickA   ] right-click at display (1380, 611) in the CAMERA panel
+12:12:03 [pickB   ] RIGHT-CLICK point B
+12:12:04 [pickB   ] right-click at display (1541, 567) in the CAMERA panel
+12:12:04 [checking] checking the plan with the controller...
+12:12:04 [checking] checking the plan with the controller...
+12:12:05 [idle    ] PLAN REFUSED: no approach height from 20 to 6 mm works: 'approach: 6 mm above A': a joint would jump 26 deg (> 20)
+12:12:05 [idle    ] GO ignored: no checked plan (state 'idle'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+12:12:08 [idle    ] GO ignored: no checked plan (state 'idle'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+12:12:08 [idle    ] GO ignored: no checked plan (state 'idle'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+12:12:09 [idle    ] GO ignored: no checked plan (state 'idle'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+12:12:09 [idle    ] GO ignored: no checked plan (state 'idle'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+12:12:45 [idle    ] press C to pick a cut
+12:13:04 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:13:04 [pickB   ] RIGHT-CLICK point B
+12:13:04 [checking] checking the plan with the controller...
+12:13:04 [checking] checking the plan with the controller...
+12:13:09 [ready   ] PLAN OK: wrist -> -51/-33/-39 (blade down, edge along the line), then a CHECK pause; cut 23 mm, 5 mm deep, 16 saw strokes of 3 mm, left gripper 119 mm away.  GO = start,  X = cancel
+12:13:57 [idle    ] press C to pick a cut
+12:14:28 [idle    ] press C to pick a cut
+12:14:37 [idle    ] CUT button pressed
+12:14:37 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:14:38 [pickA   ] right-click at display (1360, 601) in the CAMERA panel
+12:14:38 [pickB   ] RIGHT-CLICK point B
+12:14:40 [pickB   ] right-click at display (1527, 551) in the CAMERA panel
+12:14:40 [checking] checking the plan with the controller...
+12:14:40 [checking] checking the plan with the controller...
+12:14:45 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:14:45 [pickB   ] RIGHT-CLICK point B
+12:14:45 [checking] checking the plan with the controller...
+12:14:45 [checking] checking the plan with the controller...
+12:14:47 [idle    ] PLAN REFUSED: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+12:14:48 [ready   ] PLAN OK: wrist -> +23/-48/+17 (blade down, edge along the line), then a CHECK pause; cut 22 mm, 5 mm deep, 28 saw strokes of 3 mm, left gripper 116 mm away.  GO = start,  X = cancel
+12:15:26 [idle    ] press C to pick a cut
+12:15:38 [idle    ] CUT button pressed
+12:15:38 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:15:39 [pickA   ] right-click at display (1390, 595) in the CAMERA panel
+12:15:39 [pickB   ] RIGHT-CLICK point B
+12:15:40 [pickB   ] right-click at display (1508, 575) in the CAMERA panel
+12:15:40 [checking] checking the plan with the controller...
+12:15:40 [checking] checking the plan with the controller...
+12:15:46 [ready   ] PLAN OK: wrist -> +11/-50/+8 (blade down, edge along the line), then a CHECK pause; cut 28 mm, 5 mm deep, 19 saw strokes of 3 mm, left gripper 119 mm away.  GO = start,  X = cancel
+12:16:11 [idle    ] press C to pick a cut
+12:16:15 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:16:15 [pickB   ] RIGHT-CLICK point B
+12:16:15 [checking] checking the plan with the controller...
+12:16:15 [checking] checking the plan with the controller...
+12:16:19 [ready   ] PLAN OK: wrist -> -52/-36/-38 (blade down, edge along the line), then a CHECK pause; cut 22 mm, 5 mm deep, 15 saw strokes of 3 mm, left gripper 119 mm away.  GO = start,  X = cancel
+12:16:29 [idle    ] press C to pick a cut
+12:16:33 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:16:33 [pickB   ] RIGHT-CLICK point B
+12:16:33 [checking] checking the plan with the controller...
+12:16:33 [checking] checking the plan with the controller...
+12:16:38 [ready   ] PLAN OK: wrist -> -52/-36/-38 (blade down, edge along the line), then a CHECK pause; cut 22 mm, 5 mm deep, 15 saw strokes of 3 mm, left gripper 119 mm away.  GO = start,  X = cancel
+12:16:43 [idle    ] press C to pick a cut
+12:16:55 [idle    ] CUT button pressed
+12:16:55 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:16:56 [pickA   ] right-click at display (1375, 553) in the CAMERA panel
+12:16:56 [pickB   ] RIGHT-CLICK point B
+12:16:57 [pickB   ] right-click at display (1491, 604) in the CAMERA panel
+12:16:57 [checking] checking the plan with the controller...
+12:16:57 [checking] checking the plan with the controller...
+12:17:03 [ready   ] PLAN OK: wrist -> -39/-43/-30 (blade down, edge along the line), then a CHECK pause; cut 31 mm, 5 mm deep, 21 saw strokes of 3 mm, left gripper 110 mm away.  GO = start,  X = cancel
+12:17:06 [ready   ] GO pressed: starting
+12:17:06 [running ] RUNNING 1/52: wrist: blade straight down   (STOP = S)
+12:17:13 [running ] GO ignored: no checked plan (state 'running'). It is already running.
+12:17:30 [stopped ] STOPPED: wrist did not reach (-38.8, -43.1, -29.5); now [0. 0. 0.].  U = lift the knife,  C = new cut
+12:17:41 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:17:42 [stopped ] lifted 20 mm. C = new cut
+12:17:43 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:17:43 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:17:44 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:17:44 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:44 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:44 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:44 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:44 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:45 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:45 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:45 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:45 [stopped ] lift failed: SpeedFactor(5): no valid reply after 3 tries (SpeedFactor(5): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:17:46 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:17:46 [stopped ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: SpeedFactor(5): no valid reply after 3 tries (SpeedFactor(5): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:17:46 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: SpeedFactor(5): no valid reply after 3 tries (SpeedFactor(5): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:46 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:17:47 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:47 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:47 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:47 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:47 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:17:47 [stopped ] GO ignored: no checked plan (state 'stopped'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+12:17:47 [stopped ] lift failed: arrival NOT confirmed: the arm is 4.1 mm from the target (Sync reply 0,{},Sync();)
+12:17:48 [stopped ] lift failed: SpeedFactor(5): no valid reply after 3 tries (SpeedFactor(5): empty reply (dashboard busy or connection dropped))
+12:17:48 [stopped ] lifted 20 mm. C = new cut
+12:17:52 [stopped ] GO ignored: no checked plan (state 'stopped'). Press CUT, right-click A and B on the sponge, wait for PLAN OK.
+12:18:50 [idle    ] press C to pick a cut
+12:18:57 [idle    ] CUT button pressed
+12:18:57 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:18:58 [pickA   ] right-click at display (1364, 634) in the CAMERA panel
+12:18:58 [pickB   ] RIGHT-CLICK point B
+12:18:59 [pickB   ] right-click at display (1506, 572) in the CAMERA panel
+12:18:59 [checking] checking the plan with the controller...
+12:18:59 [checking] checking the plan with the controller...
+12:19:02 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+12:19:06 [ready   ] PLAN OK: wrist -> +33/-46/+25 (blade down, edge along the line), then a CHECK pause; cut 37 mm, 5 mm deep, 25 saw strokes of 3 mm, left gripper 119 mm away.  GO = start,  X = cancel
+12:19:08 [ready   ] GO pressed: starting
+12:19:09 [running ] RUNNING 1/62: wrist: blade straight down   (STOP = S)
+12:19:11 [running ] GO ignored: no checked plan (state 'running'). It is already running.
+12:19:33 [stopped ] STOPPED: wrist did not reach (33.4, -45.7, 24.5); now [0. 0. 0.].  U = lift the knife,  C = new cut
+12:20:33 [idle    ] press C to pick a cut
+12:20:40 [idle    ] CUT button pressed
+12:20:40 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:20:41 [pickA   ] right-click at display (1363, 648) in the CAMERA panel
+12:20:41 [pickB   ] RIGHT-CLICK point B
+12:20:42 [pickB   ] right-click at display (1513, 564) in the CAMERA panel
+12:20:42 [checking] checking the plan with the controller...
+12:20:42 [checking] checking the plan with the controller...
+12:20:50 [ready   ] PLAN OK: wrist -> +41/-43/+30 (blade down, edge along the line); cut 41 mm, 5 mm deep, 28 saw strokes of 3 mm, left gripper 120 mm away.  GO = start,  X = cancel
+12:21:01 [ready   ] GO pressed: starting
+12:21:01 [running ] RUNNING 1/67: wrist: blade straight down   (STOP = S)
+12:21:07 [stopped ] STOPPED: the da Vinci wrist motors do not respond (encoders did not change): is the instrument motor power on?.  U = lift the knife,  C = new cut
+12:21:37 [stopped ] wrist target roll +22, pitch +0, yaw +0 (orange ghost) - MOVE WRIST to go there
+12:21:39 [stopped ] wrist target roll +0, pitch +0, yaw +0 (orange ghost) - MOVE WRIST to go there
+12:21:40 [stopped ] wrist target roll +23, pitch +0, yaw +0 (orange ghost) - MOVE WRIST to go there
+12:21:44 [stopped ] wrist target roll +23, pitch +5, yaw +0 (orange ghost) - MOVE WRIST to go there
+12:21:47 [stopped ] wrist target roll +23, pitch -1, yaw +0 (orange ghost) - MOVE WRIST to go there
+12:21:51 [stopped ] wrist target roll +23, pitch -51, yaw +0 (orange ghost) - MOVE WRIST to go there
+12:21:53 [stopped ] wrist target roll +23, pitch -51, yaw +60 (orange ghost) - MOVE WRIST to go there
+12:26:31 [idle    ] press C to pick a cut
+12:26:39 [idle    ] CUT button pressed
+12:26:39 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:26:40 [pickA   ] right-click at display (1414, 571) in the CAMERA panel
+12:26:40 [pickB   ] RIGHT-CLICK point B
+12:26:41 [pickB   ] right-click at display (1482, 622) in the CAMERA panel
+12:26:41 [checking] checking the plan with the controller...
+12:26:41 [checking] checking the plan with the controller...
+12:26:42 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+12:26:46 [ready   ] PLAN OK: wrist -> -53/-36/-39 (blade down, edge along the line); cut 21 mm, 5 mm deep, 15 saw strokes of 3 mm, left gripper 118 mm away.  GO = start,  X = cancel
+12:26:49 [ready   ] GO pressed: starting
+12:26:49 [running ] RUNNING 1/40: wrist: blade straight down   (STOP = S)
+12:26:55 [running ] RUNNING 2/40: approach: 20 mm above A (via 1/6)   (STOP = S)
+12:26:57 [running ] RUNNING 3/40: approach: 20 mm above A (via 2/6)   (STOP = S)
+12:26:59 [running ] RUNNING 4/40: approach: 20 mm above A (via 3/6)   (STOP = S)
+12:27:01 [running ] RUNNING 5/40: approach: 20 mm above A (via 4/6)   (STOP = S)
+12:27:03 [running ] RUNNING 6/40: approach: 20 mm above A (via 5/6)   (STOP = S)
+12:27:06 [running ] RUNNING 7/40: approach: 20 mm above A   (STOP = S)
+12:27:08 [running ] RUNNING 8/40: down to 2 mm above A   (STOP = S)
+12:27:10 [running ] RUNNING 9/40: PLUNGE 5 mm at A   (STOP = S)
+12:27:12 [running ] RUNNING 10/40: saw 1/15: up   (STOP = S)
+12:27:13 [running ] RUNNING 11/40: saw 1/15: down   (STOP = S)
+12:27:15 [running ] RUNNING 12/40: saw 2/15: up   (STOP = S)
+12:27:16 [running ] RUNNING 13/40: saw 2/15: down   (STOP = S)
+12:27:18 [running ] RUNNING 14/40: saw 3/15: up   (STOP = S)
+12:27:19 [running ] RUNNING 15/40: saw 3/15: down   (STOP = S)
+12:27:21 [running ] RUNNING 16/40: saw 4/15: up   (STOP = S)
+12:27:22 [running ] RUNNING 17/40: saw 4/15: down   (STOP = S)
+12:27:24 [running ] RUNNING 18/40: saw 5/15: up   (STOP = S)
+12:27:25 [running ] RUNNING 19/40: saw 5/15: down   (STOP = S)
+12:27:27 [running ] RUNNING 20/40: saw 6/15: up   (STOP = S)
+12:27:28 [running ] RUNNING 21/40: saw 6/15: down   (STOP = S)
+12:27:30 [running ] RUNNING 22/40: saw 7/15: up   (STOP = S)
+12:27:31 [running ] RUNNING 23/40: saw 7/15: down   (STOP = S)
+12:27:33 [running ] RUNNING 24/40: saw 8/15: up   (STOP = S)
+12:27:34 [running ] RUNNING 25/40: saw 8/15: down   (STOP = S)
+12:27:36 [running ] RUNNING 26/40: saw 9/15: up   (STOP = S)
+12:27:37 [running ] RUNNING 27/40: saw 9/15: down   (STOP = S)
+12:27:39 [running ] RUNNING 28/40: saw 10/15: up   (STOP = S)
+12:27:40 [running ] RUNNING 29/40: saw 10/15: down   (STOP = S)
+12:27:42 [running ] RUNNING 30/40: saw 11/15: up   (STOP = S)
+12:27:43 [running ] RUNNING 31/40: saw 11/15: down   (STOP = S)
+12:27:45 [running ] RUNNING 32/40: saw 12/15: up   (STOP = S)
+12:27:46 [stopped ] STOPPED: stopped.  U = lift the knife,  C = new cut
+12:27:47 [stopped ] STOP sent (both arms ResetRobot, wrists hold; the left keeps its grip). U = lift the knife,  C = new cut
+12:29:36 [idle    ] press C to pick a cut
+12:31:40 [idle    ] press C to pick a cut
+12:32:15 [idle    ] press C to pick a cut
+12:32:31 [idle    ] press C to pick a cut
+12:32:53 [idle    ] CUT button pressed
+12:32:53 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:32:55 [pickA   ] right-click at display (1355, 560) in the CAMERA panel
+12:32:55 [pickA   ] that point is outside the sponge top (or < 3 mm from its edge): pick again
+12:32:57 [pickA   ] right-click at display (1377, 560) in the CAMERA panel
+12:32:57 [pickB   ] RIGHT-CLICK point B
+12:32:57 [pickB   ] right-click at display (1522, 553) in the CAMERA panel
+12:32:57 [checking] checking the plan with the controller...
+12:32:57 [checking] checking the plan with the controller...
+12:32:58 [checking] right-click ignored: press CUT first (state 'checking')
+12:33:00 [checking] right-click ignored: press CUT first (state 'checking')
+12:33:00 [checking] right-click ignored: press CUT first (state 'checking')
+12:33:00 [checking] right-click ignored: press CUT first (state 'checking')
+12:33:03 [ready   ] PLAN OK: wrist -> +0/-50/-6 (blade down, edge along the line); cutting B->A (so the edge can face the cut); cut 34 mm, 5 mm deep, 23 saw strokes of 3 mm, left gripper 112 mm away.  GO = start,  X = cancel
+12:33:04 [ready   ] GO pressed: starting
+12:33:04 [running ] RUNNING 1/52: lift straight up to 20 mm above the sponge   (STOP = S)
+12:33:06 [running ] RUNNING 2/52: wrist: blade straight down   (STOP = S)
+12:33:11 [running ] RUNNING 3/52: approach: 20 mm above A   (STOP = S)
+12:33:13 [running ] RUNNING 4/52: down to 2 mm above A   (STOP = S)
+12:33:15 [running ] RUNNING 5/52: PLUNGE 5 mm at A   (STOP = S)
+12:33:17 [running ] RUNNING 6/52: saw 1/23: up   (STOP = S)
+12:33:18 [running ] RUNNING 7/52: saw 1/23: down   (STOP = S)
+12:33:20 [running ] RUNNING 8/52: saw 2/23: up   (STOP = S)
+12:33:21 [running ] RUNNING 9/52: saw 2/23: down   (STOP = S)
+12:33:23 [running ] RUNNING 10/52: saw 3/23: up   (STOP = S)
+12:33:24 [running ] RUNNING 11/52: saw 3/23: down   (STOP = S)
+12:33:26 [running ] RUNNING 12/52: saw 4/23: up   (STOP = S)
+12:33:27 [running ] RUNNING 13/52: saw 4/23: down   (STOP = S)
+12:33:29 [running ] RUNNING 14/52: saw 5/23: up   (STOP = S)
+12:33:30 [running ] RUNNING 15/52: saw 5/23: down   (STOP = S)
+12:33:32 [running ] RUNNING 16/52: saw 6/23: up   (STOP = S)
+12:33:33 [running ] RUNNING 17/52: saw 6/23: down   (STOP = S)
+12:33:35 [running ] RUNNING 18/52: saw 7/23: up   (STOP = S)
+12:33:36 [running ] RUNNING 19/52: saw 7/23: down   (STOP = S)
+12:33:38 [running ] RUNNING 20/52: saw 8/23: up   (STOP = S)
+12:33:39 [running ] RUNNING 21/52: saw 8/23: down   (STOP = S)
+12:33:41 [running ] RUNNING 22/52: saw 9/23: up   (STOP = S)
+12:33:42 [running ] RUNNING 23/52: saw 9/23: down   (STOP = S)
+12:33:44 [running ] RUNNING 24/52: saw 10/23: up   (STOP = S)
+12:33:45 [running ] RUNNING 25/52: saw 10/23: down   (STOP = S)
+12:33:47 [running ] RUNNING 26/52: saw 11/23: up   (STOP = S)
+12:33:48 [running ] RUNNING 27/52: saw 11/23: down   (STOP = S)
+12:33:50 [running ] RUNNING 28/52: saw 12/23: up   (STOP = S)
+12:33:51 [running ] RUNNING 29/52: saw 12/23: down   (STOP = S)
+12:33:53 [running ] RUNNING 30/52: saw 13/23: up   (STOP = S)
+12:33:54 [running ] RUNNING 31/52: saw 13/23: down   (STOP = S)
+12:33:56 [running ] RUNNING 32/52: saw 14/23: up   (STOP = S)
+12:33:57 [running ] RUNNING 33/52: saw 14/23: down   (STOP = S)
+12:33:59 [running ] RUNNING 34/52: saw 15/23: up   (STOP = S)
+12:34:00 [running ] RUNNING 35/52: saw 15/23: down   (STOP = S)
+12:34:02 [running ] RUNNING 36/52: saw 16/23: up   (STOP = S)
+12:34:03 [running ] RUNNING 37/52: saw 16/23: down   (STOP = S)
+12:34:05 [running ] RUNNING 38/52: saw 17/23: up   (STOP = S)
+12:34:06 [running ] RUNNING 39/52: saw 17/23: down   (STOP = S)
+12:34:08 [running ] RUNNING 40/52: saw 18/23: up   (STOP = S)
+12:34:09 [running ] RUNNING 41/52: saw 18/23: down   (STOP = S)
+12:34:11 [running ] RUNNING 42/52: saw 19/23: up   (STOP = S)
+12:34:12 [running ] RUNNING 43/52: saw 19/23: down   (STOP = S)
+12:34:14 [running ] RUNNING 44/52: saw 20/23: up   (STOP = S)
+12:34:15 [running ] RUNNING 45/52: saw 20/23: down   (STOP = S)
+12:34:17 [running ] RUNNING 46/52: saw 21/23: up   (STOP = S)
+12:34:18 [running ] RUNNING 47/52: saw 21/23: down   (STOP = S)
+12:34:20 [running ] RUNNING 48/52: saw 22/23: up   (STOP = S)
+12:34:21 [running ] RUNNING 49/52: saw 22/23: down   (STOP = S)
+12:34:23 [stopped ] STOPPED: stopped.  U = lift the knife,  C = new cut
+12:34:23 [stopped ] STOP sent (both arms ResetRobot, wrists hold; the left keeps its grip). U = lift the knife,  C = new cut
+12:34:32 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:34:33 [stopped ] lifted 20 mm. C = new cut
+12:34:35 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:35 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:35 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:35 [stopped ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+12:34:35 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:35 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:35 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:36 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:37 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:37 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:37 [stopped ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+12:34:37 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:37 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:37 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:37 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:37 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:37 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:37 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: SpeedFactor(5): no valid reply after 3 tries (SpeedFactor(5): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:34:38 [stopped ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:38 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:39 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:39 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:39 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:39 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: SpeedFactor(5): no valid reply after 3 tries (SpeedFactor(5): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: SpeedFactor(5): no valid reply after 3 tries (SpeedFactor(5): empty reply (dashboard busy or connection dropped))
+12:34:40 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:41 [stopped ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+12:34:41 [stopped ] lift failed: ResetRobot(): no valid reply after 3 tries (ResetRobot(): empty reply (dashboard busy or connection dropped))
+12:34:41 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:41 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:41 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:41 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:41 [stopped ] lift failed: arm must be enabled and idle (mode 5), it is in mode 7
+12:34:41 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:41 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:42 [stopped ] lift failed: GetAngle(): no valid reply after 3 tries (GetAngle(): empty reply (dashboard busy or connection dropped))
+12:34:42 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:42 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:42 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:42 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:42 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:42 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:42 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:42 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: InverseSolution(26.8201,-457.6848,580.4037,-87.0151,-38.0030,175.0086,0,0,1,-66.4900,-28.5991,-69.7702,101.1755,63.3403,-39.3366): no valid reply after 3 tries (InverseSolution(26.8201,-457.6848,580.4037,-87.0151,-38.0030,175.0086,0,0,1,-66.4900,-28.5991,-69.7702,101.1755,63.3403,-39.3366): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: SpeedFactor(5): no valid reply after 3 tries (SpeedFactor(5): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+12:34:43 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:44 [stopped ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+12:34:44 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:44 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:44 [stopped ] lift failed: GetPose(): no valid reply after 3 tries (GetPose(): empty reply (dashboard busy or connection dropped))
+12:34:44 [stopped ] lifted 20 mm. C = new cut
+12:34:44 [stopped ] lift failed: RobotMode(): no valid reply after 3 tries (RobotMode(): empty reply (dashboard busy or connection dropped))
+12:35:36 [idle    ] press C to pick a cut
+12:35:36 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:35:36 [pickB   ] RIGHT-CLICK point B
+12:35:36 [checking] checking the plan with the controller...
+12:35:36 [checking] checking the plan with the controller...
+12:35:42 [idle    ] PLAN REFUSED: no left wrist connection (CAN)
+12:35:54 [idle    ] press C to pick a cut
+12:36:39 [idle    ] press C to pick a cut
+12:36:58 [idle    ] press C to pick a cut
+12:36:58 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:36:58 [pickB   ] RIGHT-CLICK point B
+12:36:58 [checking] checking the plan with the controller...
+12:36:58 [checking] checking the plan with the controller...
+12:37:02 [ready   ] PLAN OK: wrist unchanged; cut 24 mm, 5 mm deep, 16 saw strokes of 3 mm, left gripper 117 mm away.  GO = start,  X = cancel
+12:37:03 [ready   ] GO pressed: starting
+12:37:03 [running ] RUNNING 1/40: approach: 20 mm above A (via 1/5)   (STOP = S)
+12:37:03 [running ] RUNNING 2/40: approach: 20 mm above A (via 2/5)   (STOP = S)
+12:37:03 [running ] RUNNING 3/40: approach: 20 mm above A (via 3/5)   (STOP = S)
+12:37:04 [running ] RUNNING 4/40: approach: 20 mm above A (via 4/5)   (STOP = S)
+12:37:04 [running ] RUNNING 5/40: approach: 20 mm above A   (STOP = S)
+12:37:04 [running ] RUNNING 6/40: down to 2 mm above A   (STOP = S)
+12:37:04 [running ] RUNNING 7/40: PLUNGE 5 mm at A   (STOP = S)
+12:37:05 [running ] RUNNING 8/40: saw 1/16: up   (STOP = S)
+12:37:05 [running ] RUNNING 9/40: saw 1/16: down   (STOP = S)
+12:37:05 [running ] RUNNING 10/40: saw 2/16: up   (STOP = S)
+12:37:06 [running ] RUNNING 11/40: saw 2/16: down   (STOP = S)
+12:37:06 [running ] RUNNING 12/40: saw 3/16: up   (STOP = S)
+12:37:06 [running ] RUNNING 13/40: saw 3/16: down   (STOP = S)
+12:37:07 [running ] RUNNING 14/40: saw 4/16: up   (STOP = S)
+12:37:07 [running ] RUNNING 15/40: saw 4/16: down   (STOP = S)
+12:37:07 [running ] RUNNING 16/40: saw 5/16: up   (STOP = S)
+12:37:07 [running ] RUNNING 17/40: saw 5/16: down   (STOP = S)
+12:37:08 [running ] RUNNING 18/40: saw 6/16: up   (STOP = S)
+12:37:08 [running ] RUNNING 19/40: saw 6/16: down   (STOP = S)
+12:37:08 [running ] RUNNING 20/40: saw 7/16: up   (STOP = S)
+12:37:09 [running ] RUNNING 21/40: saw 7/16: down   (STOP = S)
+12:37:09 [running ] RUNNING 22/40: saw 8/16: up   (STOP = S)
+12:37:09 [running ] RUNNING 23/40: saw 8/16: down   (STOP = S)
+12:37:10 [running ] RUNNING 24/40: saw 9/16: up   (STOP = S)
+12:37:10 [running ] RUNNING 25/40: saw 9/16: down   (STOP = S)
+12:37:10 [running ] RUNNING 26/40: saw 10/16: up   (STOP = S)
+12:37:10 [running ] RUNNING 27/40: saw 10/16: down   (STOP = S)
+12:37:11 [running ] RUNNING 28/40: saw 11/16: up   (STOP = S)
+12:37:11 [running ] RUNNING 29/40: saw 11/16: down   (STOP = S)
+12:37:11 [running ] RUNNING 30/40: saw 12/16: up   (STOP = S)
+12:37:12 [running ] RUNNING 31/40: saw 12/16: down   (STOP = S)
+12:37:12 [running ] RUNNING 32/40: saw 13/16: up   (STOP = S)
+12:37:12 [running ] RUNNING 33/40: saw 13/16: down   (STOP = S)
+12:37:13 [running ] RUNNING 34/40: saw 14/16: up   (STOP = S)
+12:37:13 [running ] RUNNING 35/40: saw 14/16: down   (STOP = S)
+12:37:13 [running ] RUNNING 36/40: saw 15/16: up   (STOP = S)
+12:37:13 [running ] RUNNING 37/40: saw 15/16: down   (STOP = S)
+12:37:14 [running ] RUNNING 38/40: saw 16/16: up   (STOP = S)
+12:37:14 [running ] RUNNING 39/40: saw 16/16: down   (STOP = S)
+12:37:14 [running ] RUNNING 40/40: lift 20 mm above B   (STOP = S)
+12:37:15 [idle    ] CUT DONE (knife 20 mm above B). C = new cut
+12:37:45 [idle    ] CUT button pressed
+12:37:45 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:38:27 [idle    ] press C to pick a cut
+12:40:44 [idle    ] press C to pick a cut
+12:41:23 [idle    ] press C to pick a cut
+12:41:50 [idle    ] CUT button pressed
+12:41:50 [pickA   ] RIGHT-CLICK point A on the sponge (camera image or 3D)
+12:41:52 [pickA   ] right-click at display (1368, 535) in the CAMERA panel
+12:41:52 [pickB   ] RIGHT-CLICK point B
+12:41:53 [pickB   ] right-click at display (1491, 587) in the CAMERA panel
+12:41:53 [checking] checking the plan with the controller...
+12:41:53 [checking] checking the plan with the controller...
+12:41:55 [checking] GO ignored: no checked plan (state 'checking'). Wait for the plan check.
+12:41:59 [ready   ] PLAN OK: wrist -> -38/-45/-28 (blade down, edge along the line); cutting B->A (so the edge can face the cut); cut 33 mm, 5 mm deep, 23 saw strokes of 3 mm, left gripper 114 mm away.  GO = start,  X = cancel
+12:42:15 [ready   ] GO pressed: starting
+12:42:15 [running ] RUNNING 1/54: wrist: blade straight down   (STOP = S)
+12:42:19 [running ] RUNNING 2/54: approach: 20 mm above A (via 1/4)   (STOP = S)
+12:42:20 [running ] RUNNING 3/54: approach: 20 mm above A (via 2/4)   (STOP = S)
+12:42:22 [running ] RUNNING 4/54: approach: 20 mm above A (via 3/4)   (STOP = S)
+12:42:23 [running ] RUNNING 5/54: approach: 20 mm above A   (STOP = S)
+12:42:24 [running ] RUNNING 6/54: down to 2 mm above A   (STOP = S)
+12:42:25 [running ] RUNNING 7/54: PLUNGE 5 mm at A   (STOP = S)
+12:42:26 [running ] RUNNING 8/54: saw 1/23: up   (STOP = S)
+12:42:27 [running ] RUNNING 9/54: saw 1/23: down   (STOP = S)
+12:42:28 [running ] RUNNING 10/54: saw 2/23: up   (STOP = S)
+12:42:28 [running ] RUNNING 11/54: saw 2/23: down   (STOP = S)
+12:42:29 [running ] RUNNING 12/54: saw 3/23: up   (STOP = S)
+12:42:30 [running ] RUNNING 13/54: saw 3/23: down   (STOP = S)
+12:42:31 [running ] RUNNING 14/54: saw 4/23: up   (STOP = S)
+12:42:32 [running ] RUNNING 15/54: saw 4/23: down   (STOP = S)
+12:42:32 [running ] RUNNING 16/54: saw 5/23: up   (STOP = S)
+12:42:33 [running ] RUNNING 17/54: saw 5/23: down   (STOP = S)
+12:42:34 [running ] RUNNING 18/54: saw 6/23: up   (STOP = S)
+12:42:35 [running ] RUNNING 19/54: saw 6/23: down   (STOP = S)
+12:42:35 [running ] RUNNING 20/54: saw 7/23: up   (STOP = S)
+12:42:36 [running ] RUNNING 21/54: saw 7/23: down   (STOP = S)
+12:42:37 [running ] RUNNING 22/54: saw 8/23: up   (STOP = S)
+12:42:38 [running ] RUNNING 23/54: saw 8/23: down   (STOP = S)
+12:42:39 [running ] RUNNING 24/54: saw 9/23: up   (STOP = S)
+12:42:39 [running ] RUNNING 25/54: saw 9/23: down   (STOP = S)
+12:42:40 [running ] RUNNING 26/54: saw 10/23: up   (STOP = S)
+12:42:41 [running ] RUNNING 27/54: saw 10/23: down   (STOP = S)
+12:42:42 [running ] RUNNING 28/54: saw 11/23: up   (STOP = S)
+12:42:42 [running ] RUNNING 29/54: saw 11/23: down   (STOP = S)
+12:42:43 [running ] RUNNING 30/54: saw 12/23: up   (STOP = S)
+12:42:44 [running ] RUNNING 31/54: saw 12/23: down   (STOP = S)
+12:42:45 [running ] RUNNING 32/54: saw 13/23: up   (STOP = S)
+12:42:46 [running ] RUNNING 33/54: saw 13/23: down   (STOP = S)
+12:42:46 [running ] RUNNING 34/54: saw 14/23: up   (STOP = S)
+12:42:47 [running ] RUNNING 35/54: saw 14/23: down   (STOP = S)
+12:42:48 [running ] RUNNING 36/54: saw 15/23: up   (STOP = S)
+12:42:49 [running ] RUNNING 37/54: saw 15/23: down   (STOP = S)
+12:42:49 [running ] RUNNING 38/54: saw 16/23: up   (STOP = S)
+12:42:50 [running ] RUNNING 39/54: saw 16/23: down   (STOP = S)
+12:42:51 [running ] RUNNING 40/54: saw 17/23: up   (STOP = S)
+12:42:52 [running ] RUNNING 41/54: saw 17/23: down   (STOP = S)
+12:42:53 [running ] RUNNING 42/54: saw 18/23: up   (STOP = S)
+12:42:53 [running ] RUNNING 43/54: saw 18/23: down   (STOP = S)
+12:42:54 [running ] RUNNING 44/54: saw 19/23: up   (STOP = S)
+12:42:55 [running ] RUNNING 45/54: saw 19/23: down   (STOP = S)
+12:42:56 [running ] RUNNING 46/54: saw 20/23: up   (STOP = S)
+12:42:56 [running ] RUNNING 47/54: saw 20/23: down   (STOP = S)
+12:42:57 [running ] RUNNING 48/54: saw 21/23: up   (STOP = S)
+12:42:58 [running ] RUNNING 49/54: saw 21/23: down   (STOP = S)
+12:42:59 [running ] RUNNING 50/54: saw 22/23: up   (STOP = S)
+12:43:00 [running ] RUNNING 51/54: saw 22/23: down   (STOP = S)
+12:43:00 [running ] RUNNING 52/54: saw 23/23: up   (STOP = S)
+12:43:01 [running ] RUNNING 53/54: saw 23/23: down   (STOP = S)
+12:43:02 [running ] RUNNING 54/54: lift 20 mm above B   (STOP = S)
+12:43:03 [idle    ] CUT DONE (knife 20 mm above B). C = new cut
+12:43:17 [idle    ] STOP sent (both arms ResetRobot, wrists hold; the left keeps its grip). U = lift the knife,  C = new cut
+12:43:22 [idle    ] STOP sent (both arms ResetRobot, wrists hold; the left keeps its grip). U = lift the knife,  C = new cut
